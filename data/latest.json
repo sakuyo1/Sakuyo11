@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30 00:14",
+  "generated_at": "2026-11-30 04:42",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-11-30 00:14",
-    "slot": "close",
-    "slot_label": "收盘快照",
+    "checked_at": "2026-11-30 04:42",
+    "slot": "night",
+    "slot_label": "夜间校验",
     "target_date": "2026-11-30",
     "market_data_date": "2026-11-27",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-11-30 00:14",
+    "generated_at": "2026-11-30 04:42",
     "markets": [
       {
         "code": "SPX",
@@ -183,7 +183,7 @@
         "status": "stale"
       },
       "news": {
-        "status": "stale"
+        "status": "fresh"
       }
     },
     "sources": {
@@ -195,8 +195,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-11-30 00:14",
-    "score": -23,
+    "generated_at": "2026-11-30 04:42",
+    "score": -19,
     "stance": "谨慎防守",
     "color": "#3b9b68",
     "confidence": "中",
@@ -252,8 +252,8 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 0 / 风险词 3",
-        "contribution": -6,
+        "value": "正向词 0 / 风险词 1",
+        "contribution": -2,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
@@ -262,80 +262,28 @@
     ],
     "news_tone": {
       "positive_hits": 0,
-      "negative_hits": 3,
-      "score": -6
+      "negative_hits": 1,
+      "score": -2
     },
     "news": [
       {
         "title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
         "source": "第一财经",
-        "published": "Sun, 29 Nov 2026 03:50:35 GMT",
+        "published": "Sun, 29 Nov 2026 03:50:26 GMT",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bGpDZExGVThPcmxuX1FxX1d3QkZBLXREZnlmdWEzRXNFWVAzejkwWnhBakJtZHNnWlNWak1IVTVHNTdqQXVsdWNNdzczeDNxa0VZ?oc=5"
       },
       {
-        "title": "【美股盘前】市场关注沃什讲话，光通信与存储股普跌，PayPal暴跌超16%，迈威尔科技跌超8%",
+        "title": "【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌",
         "source": "TradingKey",
-        "published": "Sun, 29 Nov 2026 08:34:31 GMT",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXd5M1BIM2FnUHBla2RYWmZKVHpIRWpXWUpDZkMzVFJRWkgtb2xyVHFnOGZlQjhtTGQ2TXlwQzFnWF85MnQwZGpBRXZtcWUzM2pDdTA4dG9nWTlvbGVnVl9nVWg2NWFGcHZSWFFza3V5SjNVaGNObEJMQlM5SWRsWGZPdGtxMEZZX0J3TG03bXIxdTdCZjNKbTZxaTh6c1d0UG5kOFlUVnNhYTJId1RULXQ1N29yMzdYWU5NMlRfQ3VGMl81MGc?oc=5"
-      },
-      {
-        "title": "下周全球市场迎来多重考验！非农恐撼动美联储加息预期 黄仁勋国会听证会或再掀抛售潮 黄金、美元、比特币和原油如何走？",
-        "source": "FX168财经",
-        "published": "Sun, 29 Nov 2026 01:20:35 GMT",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXhaRWZ6bGlRMmtwS2NKeEU1ZWdNVzVybWRhb0o0WFFOUUNHMV9SVlRXOFZjQjFnTVBxYzI0eWN4U19JblJfY1NWRzRiZGJQcHNRc1dVbEhPODY3aWNHTkMzcXUydGRTVkR6OUM1em1Sa01LVkd6QmQ3SVpmLVJlUUNKanJWYkFWU01nV29lZU1meml1ZmM0M0NOOXA0T2JRZi1rYlMyY1BINFByMGxiWTV3TGs?oc=5"
-      },
-      {
-        "title": "一周展望：非农数据即将炸场！黄金能否“乘风破浪”？",
-        "source": "富途牛牛",
-        "published": "Sat, 28 Nov 2026 14:37:33 GMT",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXdDeG9lSmdXM0ZIeUVRRlZDMmtBUzVreE1oZmkzMnpQVjhRREF6QXE5YWdGaUI0QzZEYW9RVHhwZ2tUTmRuY2NPVE83RkkwYTdWZzBPLUY1Z0pQb3cxaUFxOEVKSW9UTXNITjc4T1BTaW55ZUw0aklYNS0yanNIZEZtRW13VG55R29VbnI1dDB4MzZ4TzZDanZPQUpPY0k?oc=5"
+        "published": "Sun, 29 Nov 2026 02:02:26 GMT",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
       }
     ],
     "events": [
       {
-        "key": "inflation",
-        "label": "通胀与就业",
-        "headline_count": 3,
-        "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
-        "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
-        "watch": [
-          {
-            "code": "US10Y",
-            "label": "美债10Y",
-            "value": "4.94%",
-            "state": "stale"
-          },
-          {
-            "code": "DXY",
-            "label": "美元指数",
-            "value": "104.04 / +0.24%",
-            "state": "fresh"
-          },
-          {
-            "code": "NDX",
-            "label": "纳斯达克",
-            "value": "24,129.50 / +2.31%",
-            "state": "fresh"
-          }
-        ],
-        "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
-        "headlines": [
-          {
-            "title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
-            "source": "第一财经",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bGpDZExGVThPcmxuX1FxX1d3QkZBLXREZnlmdWEzRXNFWVAzejkwWnhBakJtZHNnWlNWak1IVTVHNTdqQXVsdWNNdzczeDNxa0VZ?oc=5"
-          },
-          {
-            "title": "下周全球市场迎来多重考验！非农恐撼动美联储加息预期 黄仁勋国会听证会或再掀抛售潮 黄金、美元、比特币和原油如何走？",
-            "source": "FX168财经",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXhaRWZ6bGlRMmtwS2NKeEU1ZWdNVzVybWRhb0o0WFFOUUNHMV9SVlRXOFZjQjFnTVBxYzI0eWN4U19JblJfY1NWRzRiZGJQcHNRc1dVbEhPODY3aWNHTkMzcXUydGRTVkR6OUM1em1Sa01LVkd6QmQ3SVpmLVJlUUNKanJWYkFWU01nV29lZU1meml1ZmM0M0NOOXA0T2JRZi1rYlMyY1BINFByMGxiWTV3TGs?oc=5"
-          }
-        ]
-      },
-      {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 2,
+        "headline_count": 1,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -364,26 +312,56 @@
             "title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
             "source": "第一财经",
             "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bGpDZExGVThPcmxuX1FxX1d3QkZBLXREZnlmdWEzRXNFWVAzejkwWnhBakJtZHNnWlNWak1IVTVHNTdqQXVsdWNNdzczeDNxa0VZ?oc=5"
-          },
-          {
-            "title": "下周全球市场迎来多重考验！非农恐撼动美联储加息预期 黄仁勋国会听证会或再掀抛售潮 黄金、美元、比特币和原油如何走？",
-            "source": "FX168财经",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXhaRWZ6bGlRMmtwS2NKeEU1ZWdNVzVybWRhb0o0WFFOUUNHMV9SVlRXOFZjQjFnTVBxYzI0eWN4U19JblJfY1NWRzRiZGJQcHNRc1dVbEhPODY3aWNHTkMzcXUydGRTVkR6OUM1em1Sa01LVkd6QmQ3SVpmLVJlUUNKanJWYkFWU01nV29lZU1meml1ZmM0M0NOOXA0T2JRZi1rYlMyY1BINFByMGxiWTV3TGs?oc=5"
           }
         ]
       },
       {
-        "key": "commodities",
-        "label": "商品与成本",
-        "headline_count": 2,
-        "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
-        "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
+        "key": "inflation",
+        "label": "通胀与就业",
+        "headline_count": 1,
+        "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
+        "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
         "watch": [
           {
-            "code": "WTI",
-            "label": "原油",
-            "value": "83.25 / -0.52%",
+            "code": "US10Y",
+            "label": "美债10Y",
+            "value": "4.94%",
+            "state": "stale"
+          },
+          {
+            "code": "DXY",
+            "label": "美元指数",
+            "value": "104.04 / +0.24%",
             "state": "fresh"
+          },
+          {
+            "code": "NDX",
+            "label": "纳斯达克",
+            "value": "24,129.50 / +2.31%",
+            "state": "fresh"
+          }
+        ],
+        "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
+        "headlines": [
+          {
+            "title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
+            "source": "第一财经",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bGpDZExGVThPcmxuX1FxX1d3QkZBLXREZnlmdWEzRXNFWVAzejkwWnhBakJtZHNnWlNWak1IVTVHNTdqQXVsdWNNdzczeDNxa0VZ?oc=5"
+          }
+        ]
+      },
+      {
+        "key": "geopolitics",
+        "label": "地缘与贸易",
+        "headline_count": 1,
+        "macro_path": "地缘风险 → 油金与波动率 → 通胀预期和风险偏好",
+        "a_share_lens": "黄金、能源、军工、航运与出口链风险敞口",
+        "watch": [
+          {
+            "code": "VIX",
+            "label": "VIX",
+            "value": "15.44",
+            "state": "stale"
           },
           {
             "code": "GOLD",
@@ -392,23 +370,18 @@
             "state": "fresh"
           },
           {
-            "code": "US10Y",
-            "label": "美债10Y",
-            "value": "4.94%",
-            "state": "stale"
+            "code": "WTI",
+            "label": "原油",
+            "value": "83.25 / -0.52%",
+            "state": "fresh"
           }
         ],
-        "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
+        "invalidation": "失效条件：若 VIX、黄金和原油没有共振，事件尚未形成可交易的跨资产冲击。",
         "headlines": [
           {
-            "title": "下周全球市场迎来多重考验！非农恐撼动美联储加息预期 黄仁勋国会听证会或再掀抛售潮 黄金、美元、比特币和原油如何走？",
-            "source": "FX168财经",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXhaRWZ6bGlRMmtwS2NKeEU1ZWdNVzVybWRhb0o0WFFOUUNHMV9SVlRXOFZjQjFnTVBxYzI0eWN4U19JblJfY1NWRzRiZGJQcHNRc1dVbEhPODY3aWNHTkMzcXUydGRTVkR6OUM1em1Sa01LVkd6QmQ3SVpmLVJlUUNKanJWYkFWU01nV29lZU1meml1ZmM0M0NOOXA0T2JRZi1rYlMyY1BINFByMGxiWTV3TGs?oc=5"
-          },
-          {
-            "title": "一周展望：非农数据即将炸场！黄金能否“乘风破浪”？",
-            "source": "富途牛牛",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXdDeG9lSmdXM0ZIeUVRRlZDMmtBUzVreE1oZmkzMnpQVjhRREF6QXE5YWdGaUI0QzZEYW9RVHhwZ2tUTmRuY2NPVE83RkkwYTdWZzBPLUY1Z0pQb3cxaUFxOEVKSW9UTXNITjc4T1BTaW55ZUw0aklYNS0yanNIZEZtRW13VG55R29VbnI1dDB4MzZ4TzZDanZPQUpPY0k?oc=5"
+            "title": "【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌",
+            "source": "TradingKey",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
           }
         ]
       },
@@ -441,9 +414,9 @@
         "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
         "headlines": [
           {
-            "title": "【美股盘前】市场关注沃什讲话，光通信与存储股普跌，PayPal暴跌超16%，迈威尔科技跌超8%",
+            "title": "【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌",
             "source": "TradingKey",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXd5M1BIM2FnUHBla2RYWmZKVHpIRWpXWUpDZkMzVFJRWkgtb2xyVHFnOGZlQjhtTGQ2TXlwQzFnWF85MnQwZGpBRXZtcWUzM2pDdTA4dG9nWTlvbGVnVl9nVWg2NWFGcHZSWFFza3V5SjNVaGNObEJMQlM5SWRsWGZPdGtxMEZZX0J3TG03bXIxdTdCZjNKbTZxaTh6c1d0UG5kOFlUVnNhYTJId1RULXQ1N29yMzdYWU5NMlRfQ3VGMl81MGc?oc=5"
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
           }
         ]
       },
@@ -476,9 +449,9 @@
         "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
         "headlines": [
           {
-            "title": "下周全球市场迎来多重考验！非农恐撼动美联储加息预期 黄仁勋国会听证会或再掀抛售潮 黄金、美元、比特币和原油如何走？",
-            "source": "FX168财经",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXhaRWZ6bGlRMmtwS2NKeEU1ZWdNVzVybWRhb0o0WFFOUUNHMV9SVlRXOFZjQjFnTVBxYzI0eWN4U19JblJfY1NWRzRiZGJQcHNRc1dVbEhPODY3aWNHTkMzcXUydGRTVkR6OUM1em1Sa01LVkd6QmQ3SVpmLVJlUUNKanJWYkFWU01nV29lZU1meml1ZmM0M0NOOXA0T2JRZi1rYlMyY1BINFByMGxiWTV3TGs?oc=5"
+            "title": "【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌",
+            "source": "TradingKey",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
           }
         ]
       }
@@ -488,11 +461,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-11-30 00:14",
+    "generated_at": "2026-11-30 04:42",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 354,
+    "signal_count": 355,
     "matured_1d": 274,
     "directional_1d": 233,
     "hit_rate_1d": 57.5,
@@ -529,14 +502,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-11-30 00:14",
-      "slot": "close",
-      "score": "-23",
+      "captured_at": "2026-11-30 04:42",
+      "slot": "night",
+      "score": "-19",
       "stance": "谨慎防守",
       "confidence": "中",
-      "health": "markets,news,us10y,vix"
+      "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-11-30 04:42",
+        "slot": "night",
+        "signal_date": "2026-11-30",
+        "market_asof_date": "2026-11-27",
+        "score": "-19",
+        "stance": "谨慎防守",
+        "confidence": "中",
+        "sh_close": "3634.35",
+        "sh_pct": "-0.59",
+        "global_avg": "1.6177",
+        "a50_pct": "-0.07731761463676268",
+        "usdcnh": "6.6551",
+        "usdcnh_pct": "-0.09607445770472012",
+        "dxy": "104.0401",
+        "dxy_pct": "0.2378768551311694",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-11-30 00:14",
         "slot": "close",
@@ -1003,31 +1001,6 @@
         "usdcnh_pct": "-0.061481248219297235",
         "dxy": "103.8238",
         "dxy_pct": "0.10113875098944902",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": null,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": null
-      },
-      {
-        "captured_at": "2026-11-26 05:50",
-        "slot": "night",
-        "signal_date": "2026-11-26",
-        "market_asof_date": "2026-11-25",
-        "score": "-25",
-        "stance": "防守优先",
-        "confidence": "中",
-        "sh_close": "3634.35",
-        "sh_pct": "-0.59",
-        "global_avg": "-0.0173",
-        "a50_pct": "0.544921718185476",
-        "usdcnh": "6.6673",
-        "usdcnh_pct": "0.034508627156792926",
-        "dxy": "103.7034",
-        "dxy_pct": "-0.12510437403029373",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
