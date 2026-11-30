@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30 19:24",
+  "generated_at": "2026-11-30 22:16",
   "markets": [
     {
       "code": "SPX",
@@ -82,11 +82,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 13018.1,
-      "pct": -0.17560003067249585,
-      "change": -22.899999999999636,
+      "close": 12988.19,
+      "pct": -0.4049536078521543,
+      "change": -52.80999999999949,
       "previous_close": 13041.0,
-      "quote_time": "2026-11-30 19:24:42",
+      "quote_time": "2026-11-30 22:16:21",
       "stale": false
     },
     {
@@ -95,11 +95,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.6541,
-      "pct": -0.02704367553599818,
-      "change": -0.0018000000000002458,
+      "close": 6.6542,
+      "pct": -0.025541249117322362,
+      "change": -0.0016999999999995907,
       "previous_close": 6.6559,
-      "quote_time": "2026-11-30 19:24:50",
+      "quote_time": "2026-11-30 22:16:17",
       "stale": false
     },
     {
@@ -108,11 +108,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 104.3297,
-      "pct": 0.35387998283986644,
-      "change": 0.3679000000000059,
+      "close": 104.387,
+      "pct": 0.4089963813631581,
+      "change": 0.4252000000000038,
       "previous_close": 103.9618,
-      "quote_time": "2026-11-30 19:24:50",
+      "quote_time": "2026-11-30 22:16:22",
       "stale": false
     },
     {
@@ -121,11 +121,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 3686.86,
-      "pct": 0.5004770342101672,
-      "change": 18.360000000000127,
+      "close": 3638.95,
+      "pct": -0.805506337740225,
+      "change": -29.550000000000182,
       "previous_close": 3668.5,
-      "quote_time": "2026-11-30 19:24:37",
+      "quote_time": "2026-11-30 22:16:24",
       "stale": false
     },
     {
@@ -134,11 +134,11 @@
       "region": "全球商品",
       "kind": "future",
       "role": "context",
-      "close": 83.74,
-      "pct": 0.7944150216658619,
-      "change": 0.6599999999999966,
+      "close": 84.468,
+      "pct": 1.6706788637457892,
+      "change": 1.3880000000000052,
       "previous_close": 83.08,
-      "quote_time": "2026-11-30 19:24:54",
+      "quote_time": "2026-11-30 22:16:21",
       "stale": false
     }
   ],
