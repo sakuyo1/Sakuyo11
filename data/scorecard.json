@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02 05:51",
+  "generated_at": "2026-12-02 12:25",
   "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
   "status": "ready",
   "minimum_samples": 20,
-  "signal_count": 363,
-  "matured_1d": 359,
-  "directional_1d": 316,
-  "hit_rate_1d": 68.7,
+  "signal_count": 364,
+  "matured_1d": 363,
+  "directional_1d": 318,
+  "hit_rate_1d": 68.2,
   "average_return": {
-    "1d": -0.346,
+    "1d": -0.339,
     "3d": -0.695,
-    "5d": -1.616
+    "5d": -1.601
   },
   "buckets": [
     {
       "label": "防守",
-      "count": 136,
-      "avg_1d_pct": -0.403
+      "count": 137,
+      "avg_1d_pct": -0.399
     },
     {
       "label": "谨慎防守",
-      "count": 77,
-      "avg_1d_pct": -0.488
+      "count": 78,
+      "avg_1d_pct": -0.479
     },
     {
       "label": "中性",
-      "count": 48,
-      "avg_1d_pct": -0.321
+      "count": 50,
+      "avg_1d_pct": -0.298
     },
     {
       "label": "谨慎偏多",
@@ -41,14 +41,39 @@
     }
   ],
   "current": {
-    "captured_at": "2026-12-02 05:51",
-    "slot": "midday",
-    "score": "-4",
+    "captured_at": "2026-12-02 12:25",
+    "slot": "close",
+    "score": "1",
     "stance": "中性等待",
     "confidence": "中",
     "health": "markets,us10y,vix"
   },
   "recent": [
+    {
+      "captured_at": "2026-12-02 12:25",
+      "slot": "close",
+      "signal_date": "2026-12-02",
+      "market_asof_date": "2026-12-02",
+      "score": "1",
+      "stance": "中性等待",
+      "confidence": "中",
+      "sh_close": "3662.45",
+      "sh_pct": "0.25",
+      "global_avg": "0.471",
+      "a50_pct": "-0.6914640693304719",
+      "usdcnh": "6.6625",
+      "usdcnh_pct": "-0.027009588403892337",
+      "dxy": "104.7238",
+      "dxy_pct": "-0.017280572531153116",
+      "vix": "15.44",
+      "us10y": "4.94",
+      "health": "markets,us10y,vix",
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null,
+      "direction": 0,
+      "hit_1d": null
+    },
     {
       "captured_at": "2026-12-02 05:51",
       "slot": "midday",
@@ -68,7 +93,7 @@
       "vix": "15.44",
       "us10y": "4.94",
       "health": "markets,us10y,vix",
-      "return_1d": null,
+      "return_1d": 0.25,
       "return_3d": null,
       "return_5d": null,
       "direction": 0,
@@ -93,7 +118,7 @@
       "vix": "15.44",
       "us10y": "4.94",
       "health": "markets,us10y,vix",
-      "return_1d": null,
+      "return_1d": 0.25,
       "return_3d": null,
       "return_5d": null,
       "direction": 0,
@@ -143,11 +168,11 @@
       "vix": "15.44",
       "us10y": "4.94",
       "health": "markets,us10y,vix",
-      "return_1d": null,
+      "return_1d": 0.25,
       "return_3d": null,
       "return_5d": null,
       "direction": -1,
-      "hit_1d": null
+      "hit_1d": false
     },
     {
       "captured_at": "2026-12-01 04:12",
@@ -168,11 +193,11 @@
       "vix": "15.44",
       "us10y": "4.94",
       "health": "markets,us10y,vix",
-      "return_1d": null,
+      "return_1d": 0.25,
       "return_3d": null,
       "return_5d": null,
       "direction": -1,
-      "hit_1d": null
+      "hit_1d": false
     },
     {
       "captured_at": "2026-11-30 22:16",
@@ -515,31 +540,6 @@
       "usdcnh_pct": "-0.10358027471289999",
       "dxy": "104.0442",
       "dxy_pct": "0.24182701756956249",
-      "vix": "15.44",
-      "us10y": "4.94",
-      "health": "markets,us10y,vix",
-      "return_1d": -0.41,
-      "return_3d": null,
-      "return_5d": null,
-      "direction": -1,
-      "hit_1d": true
-    },
-    {
-      "captured_at": "2026-11-28 01:26",
-      "slot": "close",
-      "signal_date": "2026-11-28",
-      "market_asof_date": "2026-11-27",
-      "score": "-14",
-      "stance": "谨慎防守",
-      "confidence": "中",
-      "sh_close": "3634.35",
-      "sh_pct": "-0.59",
-      "global_avg": "1.4844",
-      "a50_pct": "-0.14223379009415948",
-      "usdcnh": "6.6547",
-      "usdcnh_pct": "-0.10207911131127068",
-      "dxy": "103.9986",
-      "dxy_pct": "0.19789350362064972",
       "vix": "15.44",
       "us10y": "4.94",
       "health": "markets,us10y,vix",
