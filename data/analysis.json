@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04 23:55",
-  "score": -37,
+  "generated_at": "2026-12-05 05:00",
+  "score": -42,
   "stance": "防守优先",
   "color": "#08783e",
   "confidence": "中",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.46%",
-      "contribution": -3.2,
+      "value": "6 个市场均值 -0.77%",
+      "contribution": -5.4,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.47%",
-      "contribution": 2.8,
+      "value": "富时 A50 +0.27%",
+      "contribution": 1.6,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6655 (+0.09%) / DXY 104.82 (-0.22%)",
-      "contribution": 0.0,
+      "value": "USD/CNH 6.6658 (+0.09%) / DXY 104.92 (-0.13%)",
+      "contribution": -0.5,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 0",
-      "contribution": 4,
+      "value": "正向词 2 / 风险词 1",
+      "contribution": 2,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,15 +67,15 @@
   ],
   "news_tone": {
     "positive_hits": 2,
-    "negative_hits": 0,
-    "score": 4
+    "negative_hits": 1,
+    "score": 2
   },
   "news": [
     {
-      "title": "黄金大起大落后，A股市场贵金属板块何去何从？",
-      "source": "21财经",
-      "published": "Fri, 04 Dec 2026 03:53:10 GMT",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGpyZl9sMGM0MzVlSklMZUxaeFNOV2RCeWZkcGFRam5jTkVWQlNreGdnSG42eGpTU2NFSERxdHY3N3AtaHlLNklOUFp3WmNRSTB2UW5UQ3dnWkNiZHVWaHFRMjNiOEhwcTFIMlltTUpldnJ3T3hFdVdwNDZMRHRPTGFnNnZVS0t5Uk5nWjROZw?oc=5"
+      "title": "【早报】国常会：加力发挥“国家队”稳市作用；深夜，美股存储股全线大爆发；黄金、白银，同步反弹",
+      "source": "财联社",
+      "published": "Fri, 04 Dec 2026 01:38:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvaXJGdW9yb05jVDRRaHotSjVyaTJPSVFzd3pydDQ4VW5rVjNlUFc1NV9RVnM0N2NBWTk5TFNRX2xGVGRnMVdBbg?oc=5"
     },
     {
       "title": "A股盘前播报| 纳指涨0.34% 央行8000亿逆回购人形机器人提速_短线策略",
@@ -84,10 +84,10 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kOE0zUlhzTWk5WEx3WGt1anFhamMxVnNtRi1HS1hjdE0zX3JHZ2RKelZCRl9YbnZLQ1V1bjhvZ1Q3VzlINllHQUQtWjlaNUo0MWw0eGRDTl9iLXM3c2M3Wg?oc=5"
     },
     {
-      "title": "【早报】国常会：加力发挥“国家队”稳市作用；深夜，美股存储股全线大爆发；黄金、白银，同步反弹",
-      "source": "财联社",
-      "published": "Fri, 04 Dec 2026 01:38:05 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvaXJGdW9yb05jVDRRaHotSjVyaTJPSVFzd3pydDQ4VW5rVjNlUFc1NV9RVnM0N2NBWTk5TFNRX2xGVGRnMVdBbg?oc=5"
+      "title": "全球市场“黑色星期五”！美股集体崩跌、黄金直逼3500、比特币失守58000美元！华尔街大佬发出可怕警告",
+      "source": "FX168财经",
+      "published": "Fri, 04 Dec 2026 10:39:39 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUktxRWRXV0o1Y2d3akt6M0pIVVgzekQ0NnpYRS1jREtfMG9RZm4tcWtxVnVUbk5ObEZIeEZJeGNvMlFMVy1lLXdjaHR3akNaY2tFU2JhZ0JiWm5HcDNxd0JnUGt0RU5kejM3bDFWNVRjVFZfemRZRzRmcGF2eGhSRng3cm8?oc=5"
     },
     {
       "title": "现货黄金回落至3640美元附近，受OpenAI增长前景存疑拖累科技股情绪_金市直播",
@@ -131,13 +131,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "82.09 / -2.70%",
+          "value": "83.36 / -1.19%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,763.80 / -0.19%",
+          "value": "3,810.43 / +1.05%",
           "state": "fresh"
         },
         {
@@ -150,14 +150,54 @@
       "invalidation": "失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。",
       "headlines": [
         {
-          "title": "黄金大起大落后，A股市场贵金属板块何去何从？",
-          "source": "21财经",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGpyZl9sMGM0MzVlSklMZUxaeFNOV2RCeWZkcGFRam5jTkVWQlNreGdnSG42eGpTU2NFSERxdHY3N3AtaHlLNklOUFp3WmNRSTB2UW5UQ3dnWkNiZHVWaHFRMjNiOEhwcTFIMlltTUpldnJ3T3hFdVdwNDZMRHRPTGFnNnZVS0t5Uk5nWjROZw?oc=5"
-        },
-        {
           "title": "【早报】国常会：加力发挥“国家队”稳市作用；深夜，美股存储股全线大爆发；黄金、白银，同步反弹",
           "source": "财联社",
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvaXJGdW9yb05jVDRRaHotSjVyaTJPSVFzd3pydDQ4VW5rVjNlUFc1NV9RVnM0N2NBWTk5TFNRX2xGVGRnMVdBbg?oc=5"
+        },
+        {
+          "title": "全球市场“黑色星期五”！美股集体崩跌、黄金直逼3500、比特币失守58000美元！华尔街大佬发出可怕警告",
+          "source": "FX168财经",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUktxRWRXV0o1Y2d3akt6M0pIVVgzekQ0NnpYRS1jREtfMG9RZm4tcWtxVnVUbk5ObEZIeEZJeGNvMlFMVy1lLXdjaHR3akNaY2tFU2JhZ0JiWm5HcDNxd0JnUGt0RU5kejM3bDFWNVRjVFZfemRZRzRmcGF2eGhSRng3cm8?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "currency",
+      "label": "美元与人民币",
+      "headline_count": 3,
+      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
+      "watch": [
+        {
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "104.92 / -0.13%",
+          "state": "fresh"
+        },
+        {
+          "code": "USDCNH",
+          "label": "USD/CNH",
+          "value": "6.6658 / +0.09%",
+          "state": "fresh"
+        },
+        {
+          "code": "A50",
+          "label": "富时A50",
+          "value": "12,768.04 / +0.27%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
+      "headlines": [
+        {
+          "title": "全球市场“黑色星期五”！美股集体崩跌、黄金直逼3500、比特币失守58000美元！华尔街大佬发出可怕警告",
+          "source": "FX168财经",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUktxRWRXV0o1Y2d3akt6M0pIVVgzekQ0NnpYRS1jREtfMG9RZm4tcWtxVnVUbk5ObEZIeEZJeGNvMlFMVy1lLXdjaHR3akNaY2tFU2JhZ0JiWm5HcDNxd0JnUGt0RU5kejM3bDFWNVRjVFZfemRZRzRmcGF2eGhSRng3cm8?oc=5"
+        },
+        {
+          "title": "现货黄金回落至3640美元附近，受OpenAI增长前景存疑拖累科技股情绪_金市直播",
+          "source": "黄金网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oTUFqVXF1UDZYVURnM2hINTZCMy1IQlMxMzFCaTRkRW1pUERMeFpxdmJkU3NmVzI1S09qTzd5d3FEZ19XeTJOQzRUSEZWS0xiVUJfdG5Bbmx5cklzWHlhcWJQSC0yQkM0?oc=5"
         }
       ]
     },
@@ -177,13 +217,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.82 / -0.22%",
+          "value": "104.92 / -0.13%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6655 / +0.09%",
+          "value": "6.6658 / +0.09%",
           "state": "fresh"
         }
       ],
@@ -217,13 +257,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.82 / -0.22%",
+          "value": "104.92 / -0.13%",
           "state": "fresh"
         },
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,224.53 / -2.21%",
+          "value": "24,187.18 / -2.36%",
           "state": "fresh"
         }
       ],
@@ -251,13 +291,13 @@
         {
           "code": "NDX",
           "label": "纳斯达克",
-          "value": "24,224.53 / -2.21%",
+          "value": "24,187.18 / -2.36%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,793.41 / +0.47%",
+          "value": "12,768.04 / +0.27%",
           "state": "fresh"
         },
         {
@@ -278,46 +318,6 @@
           "title": "现货黄金回落至3640美元附近，受OpenAI增长前景存疑拖累科技股情绪_金市直播",
           "source": "黄金网",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oTUFqVXF1UDZYVURnM2hINTZCMy1IQlMxMzFCaTRkRW1pUERMeFpxdmJkU3NmVzI1S09qTzd5d3FEZ19XeTJOQzRUSEZWS0xiVUJfdG5Bbmx5cklzWHlhcWJQSC0yQkM0?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "currency",
-      "label": "美元与人民币",
-      "headline_count": 2,
-      "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
-      "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
-      "watch": [
-        {
-          "code": "DXY",
-          "label": "美元指数",
-          "value": "104.82 / -0.22%",
-          "state": "fresh"
-        },
-        {
-          "code": "USDCNH",
-          "label": "USD/CNH",
-          "value": "6.6655 / +0.09%",
-          "state": "fresh"
-        },
-        {
-          "code": "A50",
-          "label": "富时A50",
-          "value": "12,793.41 / +0.47%",
-          "state": "fresh"
-        }
-      ],
-      "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
-      "headlines": [
-        {
-          "title": "现货黄金回落至3640美元附近，受OpenAI增长前景存疑拖累科技股情绪_金市直播",
-          "source": "黄金网",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oTUFqVXF1UDZYVURnM2hINTZCMy1IQlMxMzFCaTRkRW1pUERMeFpxdmJkU3NmVzI1S09qTzd5d3FEZ19XeTJOQzRUSEZWS0xiVUJfdG5Bbmx5cklzWHlhcWJQSC0yQkM0?oc=5"
-        },
-        {
-          "title": "币圈跌倒，黄金吃饱！金价收复3700美元后，今晚21:30非农定方向",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWlPQkEwckNJbHNxakx4dEV6SnNOOXZyeEdtTnNUWFU3c1dqa0pCbFRpcTNoeFVNeUVVSkNRdjlUcUVBVWRMMFNWWWdjNWVmTmZubW4yLUVxVGNXSGJHYUVROGdIUkM3M1ZhUmllTmpmeWhVSi1CMUJDNTdqVFlGeDR0UDhEYllOTkFmbl9VSjFYNF9aY0hrUlhZdVFtSlgyc1BfbHN3?oc=5"
         }
       ]
     }
