@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07 19:18",
+  "generated_at": "2026-12-07 22:02",
   "score": -43,
   "stance": "防守优先",
   "color": "#08783e",
@@ -33,14 +33,14 @@
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.15%",
-      "contribution": 0.9,
+      "value": "富时 A50 -0.01%",
+      "contribution": -0.1,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6650 (+0.01%) / DXY 104.59 (-0.37%)",
-      "contribution": 1.8,
+      "value": "USD/CNH 6.6671 (+0.04%) / DXY 104.67 (-0.29%)",
+      "contribution": 1.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 2",
-      "contribution": -2,
+      "value": "正向词 1 / 风险词 1",
+      "contribution": 0,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,10 +67,16 @@
   ],
   "news_tone": {
     "positive_hits": 1,
-    "negative_hits": 2,
-    "score": -2
+    "negative_hits": 1,
+    "score": 0
   },
   "news": [
+    {
+      "title": "推荐几个财经APP？2026年6款主流财经APP评测：全球行情、美股23小时交易怎么看？",
+      "source": "新浪网",
+      "published": "Mon, 07 Dec 2026 13:35:35 GMT",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mRWs1ck14d1FNVVBsYXY4UHpuajBaaFE1RHJVSGNXWE1pRDVRamo3YkZzTldrXy1GOUR1TDRMVFRQRmhaNk5LaERybHM2T2NneGw4ajctWWhXQkZpTTNnQTgyVC1lSVdBOERiQ196aHVyQQ?oc=5"
+    },
     {
       "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
       "source": "财联社",
@@ -112,12 +118,6 @@
       "source": "金十数据",
       "published": "Mon, 07 Dec 2026 03:39:39 GMT",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JUFZBRHRKQlVaM01mb2hmdWdQbUZpeXltZGlsY3JiV0pkRnR4ei1NbEdVRF9CTXo3LW84WFJOS3V2OWwwWW4tZHdSMXhKdHc?oc=5"
-    },
-    {
-      "title": "美银警告全球升息潮或引爆美股修正实质殖利率逼近3%_公司新闻",
-      "source": "证券之星",
-      "published": "Sun, 06 Dec 2026 13:08:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91c0RTVXpTR09tZ2Nwd294aXkwR0s3YktfbHJoS1JLZFZEVUEtYXNNbVVVc3dLeElmTUJRNnk3cThDblBUdGJCbGNYeGJJVEtFT1dHeU9JZ3l1cEx0VUNSVEhmMzQ?oc=5"
     }
   ],
   "events": [
@@ -137,13 +137,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.59 / -0.37%",
+          "value": "104.67 / -0.29%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6650 / +0.01%",
+          "value": "6.6671 / +0.04%",
           "state": "fresh"
         }
       ],
@@ -177,7 +177,7 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "104.59 / -0.37%",
+          "value": "104.67 / -0.29%",
           "state": "fresh"
         },
         {
