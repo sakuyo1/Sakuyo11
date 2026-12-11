@@ -1,23 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11 13:59",
+  "generated_at": "2026-12-11 19:34",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-11 13:59",
-    "slot": "night",
-    "slot_label": "夜间校验",
+    "checked_at": "2026-12-11 19:34",
+    "slot": "overnight",
+    "slot_label": "外围收盘",
     "target_date": "2026-12-11",
     "market_data_date": "2026-12-11",
-    "market_state": "closed",
+    "market_state": "live",
     "pulse_updated": true,
-    "daily_updated": true,
+    "daily_updated": false,
     "pulse_file": "data/pulses/2026-12.csv",
-    "daily_file": "data/2026.csv",
-    "message": "夜间校验已更新"
+    "message": "外围收盘已更新"
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-11 13:59",
+    "generated_at": "2026-12-11 19:34",
     "markets": [
       {
         "code": "SPX",
@@ -60,11 +59,11 @@
         "name": "恒生指数",
         "region": "中国香港",
         "kind": "index",
-        "close": 22196.54,
-        "pct": -1.02,
-        "change": -227.89,
+        "close": 22227.41,
+        "pct": -0.88,
+        "change": -197.02,
         "previous_close": 22424.43,
-        "quote_time": "2026/12/11 13:44:21",
+        "quote_time": "2026/12/11 18:31:35",
         "stale": false
       },
       {
@@ -99,11 +98,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 12690.43,
-        "pct": 0.18496881661009823,
-        "change": 23.43000000000029,
-        "previous_close": 12667.0,
-        "quote_time": "2026-12-11 13:59:44",
+        "close": 12694.44,
+        "pct": 0.29580469305523494,
+        "change": 37.44000000000051,
+        "previous_close": 12657.0,
+        "quote_time": "2026-12-11 19:34:48",
         "stale": false
       },
       {
@@ -112,11 +111,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6817,
-        "pct": -0.020948362286954403,
-        "change": -0.0013999999999994017,
+        "close": 6.6823,
+        "pct": -0.011970492735402516,
+        "change": -0.0007999999999999119,
         "previous_close": 6.6831,
-        "quote_time": "2026-12-11 13:59:34",
+        "quote_time": "2026-12-11 19:34:46",
         "stale": false
       },
       {
@@ -125,11 +124,11 @@
         "region": "全球",
         "kind": "index",
         "role": "scored",
-        "close": 105.6015,
-        "pct": -0.07844109442831648,
-        "change": -0.08289999999999509,
+        "close": 105.1436,
+        "pct": -0.5117122299979848,
+        "change": -0.5407999999999902,
         "previous_close": 105.6844,
-        "quote_time": "2026-12-11 13:59:42",
+        "quote_time": "2026-12-11 19:34:46",
         "stale": false
       },
       {
@@ -138,11 +137,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 3672.56,
-        "pct": -1.9552565540071565,
-        "change": -73.24000000000024,
+        "close": 3755.074,
+        "pct": 0.24758396070265754,
+        "change": 9.273999999999887,
         "previous_close": 3745.8,
-        "quote_time": "2026-12-11 13:59:43",
+        "quote_time": "2026-12-11 19:34:44",
         "stale": false
       },
       {
@@ -151,11 +150,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 79.194,
-        "pct": -3.3158344524477967,
-        "change": -2.715999999999994,
+        "close": 77.346,
+        "pct": -5.571969234525687,
+        "change": -4.563999999999993,
         "previous_close": 81.91,
-        "quote_time": "2026-12-11 13:59:42",
+        "quote_time": "2026-12-11 19:34:52",
         "stale": false
       }
     ],
@@ -197,8 +196,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-11 13:59",
-    "score": -28,
+    "generated_at": "2026-12-11 19:34",
+    "score": -26,
     "stance": "防守优先",
     "color": "#08783e",
     "confidence": "中",
@@ -224,20 +223,20 @@
       },
       {
         "label": "外围股市",
-        "value": "6 个市场均值 -1.98%",
-        "contribution": -13.9,
+        "value": "6 个市场均值 -1.96%",
+        "contribution": -13.7,
         "note": "衡量隔夜风险偏好共振"
       },
       {
         "label": "A50 先行",
-        "value": "富时 A50 +0.18%",
-        "contribution": 1.1,
+        "value": "富时 A50 +0.30%",
+        "contribution": 1.8,
         "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6817 (-0.02%) / DXY 105.60 (-0.08%)",
-        "contribution": 0.6,
+        "value": "USD/CNH 6.6823 (-0.01%) / DXY 105.14 (-0.51%)",
+        "contribution": 2.7,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
@@ -254,7 +253,7 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 0 / 风险词 10",
+        "value": "正向词 1 / 风险词 11",
         "contribution": -8,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
@@ -263,16 +262,22 @@
       "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
     ],
     "news_tone": {
-      "positive_hits": 0,
-      "negative_hits": 10,
+      "positive_hits": 1,
+      "negative_hits": 11,
       "score": -8
     },
     "news": [
       {
-        "title": "特朗普把美股暴跌归咎美联储 沃什拒绝低头",
-        "source": "同花顺",
-        "published": "Fri, 11 Dec 2026 00:48:29 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUd6VzY1MnNZTVBlUDdlX1BYSDFaQkhIR0pwM0hra3cxbk4xdGh0amFzMmxjdDd6QnJPT21NS29CSXNVU1NoQnVMVXRBMl9ma3ZHZmI0aDBKNlBZWTRyZg?oc=5"
+        "title": "特朗普炮轰升级：美股暴跌都怪美联储 沃什不愿与理事会对着干",
+        "source": "财联社",
+        "published": "Fri, 11 Dec 2026 00:30:02 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0dDB5U2JJQTNsbktSU3NOZzU1a2lPcW9NUTJ5eXpfLV9mWHBKMEhYOGRTenN1bEZTWEN5d1RIRTFwYzJ1U014MQ?oc=5"
+      },
+      {
+        "title": "全球股市为何全线下跌？背后三大利空",
+        "source": "凤凰网",
+        "published": "Fri, 11 Dec 2026 03:45:53 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tNmcxNGZhUHhycWMtNkZxVUhCeXR6cVlzcTNwZFlGODhQQWQxd0pmcXZSVFJWaVJYZE1tZldoR0tTaFVGYkU0RjM0S3U1M1NZ?oc=5"
       },
       {
         "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
@@ -281,16 +286,16 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
       },
       {
-        "title": "美联储加息路径博弈与全球资产再定价",
-        "source": "富途牛牛",
-        "published": "Fri, 11 Dec 2026 04:05:58 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4ZXBIM044T04wTXByY3Bna2RtTHhsNVd5SnNZOHZJV3ptWjBRdndwMjN2Q09wS2tnMmtGTXFEQXhXQ1BWNlpDbTV3QXdTc1lV?oc=5"
+        "title": "特朗普把美股暴跌归咎美联储 沃什拒绝低头",
+        "source": "同花顺",
+        "published": "Fri, 11 Dec 2026 01:39:07 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUd6VzY1MnNZTVBlUDdlX1BYSDFaQkhIR0pwM0hra3cxbk4xdGh0amFzMmxjdDd6QnJPT21NS29CSXNVU1NoQnVMVXRBMl9ma3ZHZmI0aDBKNlBZWTRyZg?oc=5"
       },
       {
-        "title": "凯文·沃什表示，美联储正在为人工智能热潮失败、股市下跌以及美国经济放缓的情景做准备。 ​",
-        "source": "新浪网",
-        "published": "Fri, 11 Dec 2026 03:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ORm9ORUtNVkQxQXN6cWJNZEZRZUZfUVBza2pRVHVCTU5SdzY5UFVONmM4elFLSkZkQ2VTeXhXc3VQY2xUaE9uVG9RYVh3QzNXVnpibXlPaE5BSXhOTGJaVGhPRQ?oc=5"
+        "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹",
+        "source": "富途牛牛",
+        "published": "Fri, 11 Dec 2026 07:44:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlJLekVydm5lQ3ZmUktOWWRpcDVUYWgyUnloVmhVQ2lqc0Q5Q0pFSzJWYkhsRHp6ajF4RWNtRThLOVMtT21XVllISzI0MHA1cFB1MU80Q2ZMM1RjMnozV1BQMG1hRVRVUmUyR0xnTmUzVVdscnZLazJVaXZiT2ZZREtFN1N6T1k4eUVVaENyYjJUT2ZNR29fT250VEFVWFNVMjlz?oc=5"
       },
       {
         "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
@@ -305,23 +310,17 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zM3FKNFg0YmFmNXlVZDN6OEJ4OHU5R2N4X2locGhkcFh3NVBXYkxqLXc5ZVFMcGwwYUEzalQzb1pNR1d5RDdTRm41QldxN081cF9nelg1NXUzOC1lUVpJdzRLMU5hamVfUlhrSjI3SGs?oc=5"
       },
       {
-        "title": "世界黄金协会展望2027年黄金市场：货币政策走向成关键变量 金价仍具上行空间",
-        "source": "Moomoo",
-        "published": "Thu, 10 Dec 2026 08:46:24 GMT",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0FBN0FkNV9QQVpVVTJoc0Z0bkxNLVB2aUphVzFfVk5SYmp3YXlWOWZZWGF5c3lUd3RaSXE1M2NsWmhmT3o0aFRvSlBvbThURnpiV0tFRnd4dHJoRHoyTmpGeWljX0VlaXZMaFNmNHBxOXVzd2Z1Z3ozbXpLd3ZQV2t0TXpabllpbFhwb1hDamtXY1FBY3dpRGs4Znc5cEVtS2JXMA?oc=5"
-      },
-      {
-        "title": "海外研选日报1210 | 高盛：美联储点阵图鹰派程度超预期 明年指向两次加息",
+        "title": "美联储加息路径博弈与全球资产再定价",
         "source": "富途牛牛",
-        "published": "Thu, 10 Dec 2026 12:33:02 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlRqeTlBT19BQjVrZ2t3TTJCNXZWOWZORHcwMFRXRUdlNVJXb0ZpdEVyb1JGWHZWMkxKbDVLZUNSM3Z4Y01OTlFBNU9aalM1V0lwMjl2MkF5R0JsYWJEaTgwWmhuMUM2UWVxTkd1cUhsblFqcFNJTjA5cHAyMk80X1VmeTZVdVF1OUtRMmJlSzhqSk9IQ29NYWJ1dXlyMnQ2M0w3UVVha0xLbDA?oc=5"
+        "published": "Fri, 11 Dec 2026 04:05:58 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4ZXBIM044T04wTXByY3Bna2RtTHhsNVd5SnNZOHZJV3ptWjBRdndwMjN2Q09wS2tnMmtGTXFEQXhXQ1BWNlpDbTV3QXdTc1lV?oc=5"
       }
     ],
     "events": [
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 7,
+        "headline_count": 6,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -334,22 +333,22 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "105.60 / -0.08%",
+            "value": "105.14 / -0.51%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6817 / -0.02%",
+            "value": "6.6823 / -0.01%",
             "state": "fresh"
           }
         ],
         "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
         "headlines": [
           {
-            "title": "特朗普把美股暴跌归咎美联储 沃什拒绝低头",
-            "source": "同花顺",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KLUd6VzY1MnNZTVBlUDdlX1BYSDFaQkhIR0pwM0hra3cxbk4xdGh0amFzMmxjdDd6QnJPT21NS29CSXNVU1NoQnVMVXRBMl9ma3ZHZmI0aDBKNlBZWTRyZg?oc=5"
+            "title": "特朗普炮轰升级：美股暴跌都怪美联储 沃什不愿与理事会对着干",
+            "source": "财联社",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0dDB5U2JJQTNsbktSU3NOZzU1a2lPcW9NUTJ5eXpfLV9mWHBKMEhYOGRTenN1bEZTWEN5d1RIRTFwYzJ1U014MQ?oc=5"
           },
           {
             "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
@@ -359,22 +358,102 @@
         ]
       },
       {
+        "key": "currency",
+        "label": "美元与人民币",
+        "headline_count": 3,
+        "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+        "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
+        "watch": [
+          {
+            "code": "DXY",
+            "label": "美元指数",
+            "value": "105.14 / -0.51%",
+            "state": "fresh"
+          },
+          {
+            "code": "USDCNH",
+            "label": "USD/CNH",
+            "value": "6.6823 / -0.01%",
+            "state": "fresh"
+          },
+          {
+            "code": "A50",
+            "label": "富时A50",
+            "value": "12,694.44 / +0.30%",
+            "state": "fresh"
+          }
+        ],
+        "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
+        "headlines": [
+          {
+            "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+            "source": "证券之星",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
+          },
+          {
+            "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
+            "source": "汇通财经",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
+          }
+        ]
+      },
+      {
+        "key": "inflation",
+        "label": "通胀与就业",
+        "headline_count": 2,
+        "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
+        "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
+        "watch": [
+          {
+            "code": "US10Y",
+            "label": "美债10Y",
+            "value": "4.94%",
+            "state": "stale"
+          },
+          {
+            "code": "DXY",
+            "label": "美元指数",
+            "value": "105.14 / -0.51%",
+            "state": "fresh"
+          },
+          {
+            "code": "NDX",
+            "label": "纳斯达克",
+            "value": "23,334.34 / -3.03%",
+            "state": "fresh"
+          }
+        ],
+        "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
+        "headlines": [
+          {
+            "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹",
+            "source": "富途牛牛",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlJLekVydm5lQ3ZmUktOWWRpcDVUYWgyUnloVmhVQ2lqc0Q5Q0pFSzJWYkhsRHp6ajF4RWNtRThLOVMtT21XVllISzI0MHA1cFB1MU80Q2ZMM1RjMnozV1BQMG1hRVRVUmUyR0xnTmUzVVdscnZLazJVaXZiT2ZZREtFN1N6T1k4eUVVaENyYjJUT2ZNR29fT250VEFVWFNVMjlz?oc=5"
+          },
+          {
+            "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
+            "source": "汇通财经",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
+          }
+        ]
+      },
+      {
         "key": "commodities",
         "label": "商品与成本",
-        "headline_count": 3,
+        "headline_count": 2,
         "macro_path": "商品价格 → 输入成本与通胀预期 → 企业利润分配",
         "a_share_lens": "能源、化工、有色、航空运输与中下游成本敏感行业",
         "watch": [
           {
             "code": "WTI",
             "label": "原油",
-            "value": "79.19 / -3.32%",
+            "value": "77.35 / -5.57%",
             "state": "fresh"
           },
           {
             "code": "GOLD",
             "label": "黄金",
-            "value": "3,672.56 / -1.96%",
+            "value": "3,755.07 / +0.25%",
             "state": "fresh"
           },
           {
@@ -397,151 +476,6 @@
             "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zM3FKNFg0YmFmNXlVZDN6OEJ4OHU5R2N4X2locGhkcFh3NVBXYkxqLXc5ZVFMcGwwYUEzalQzb1pNR1d5RDdTRm41QldxN081cF9nelg1NXUzOC1lUVpJdzRLMU5hamVfUlhrSjI3SGs?oc=5"
           }
         ]
-      },
-      {
-        "key": "currency",
-        "label": "美元与人民币",
-        "headline_count": 3,
-        "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
-        "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
-        "watch": [
-          {
-            "code": "DXY",
-            "label": "美元指数",
-            "value": "105.60 / -0.08%",
-            "state": "fresh"
-          },
-          {
-            "code": "USDCNH",
-            "label": "USD/CNH",
-            "value": "6.6817 / -0.02%",
-            "state": "fresh"
-          },
-          {
-            "code": "A50",
-            "label": "富时A50",
-            "value": "12,690.43 / +0.18%",
-            "state": "fresh"
-          }
-        ],
-        "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
-        "headlines": [
-          {
-            "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
-            "source": "证券之星",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5"
-          },
-          {
-            "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
-            "source": "汇通财经",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
-          }
-        ]
-      },
-      {
-        "key": "inflation",
-        "label": "通胀与就业",
-        "headline_count": 1,
-        "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
-        "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
-        "watch": [
-          {
-            "code": "US10Y",
-            "label": "美债10Y",
-            "value": "4.94%",
-            "state": "stale"
-          },
-          {
-            "code": "DXY",
-            "label": "美元指数",
-            "value": "105.60 / -0.08%",
-            "state": "fresh"
-          },
-          {
-            "code": "NDX",
-            "label": "纳斯达克",
-            "value": "23,334.34 / -3.03%",
-            "state": "fresh"
-          }
-        ],
-        "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
-        "headlines": [
-          {
-            "title": "12月11日财经早餐：美通胀降温难解加息忧虑，金价重挫近4%，油价承压回落，美元走强主导大宗商品",
-            "source": "汇通财经",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdEpUeHlGMDJZNmxKMlliX2I0M0Z5RDFEQ3RuSjByZEF6TXY1U3M5bEszbVJHRk9YTWx0Y0xKei1OenAtM09KS1ExcWI5SWlJcnBLNnBwVEs2N3c?oc=5"
-          }
-        ]
-      },
-      {
-        "key": "technology",
-        "label": "科技与产业",
-        "headline_count": 1,
-        "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
-        "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
-        "watch": [
-          {
-            "code": "NDX",
-            "label": "纳斯达克",
-            "value": "23,334.34 / -3.03%",
-            "state": "fresh"
-          },
-          {
-            "code": "A50",
-            "label": "富时A50",
-            "value": "12,690.43 / +0.18%",
-            "state": "fresh"
-          },
-          {
-            "code": "US10Y",
-            "label": "美债10Y",
-            "value": "4.94%",
-            "state": "stale"
-          }
-        ],
-        "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
-        "headlines": [
-          {
-            "title": "凯文·沃什表示，美联储正在为人工智能热潮失败、股市下跌以及美国经济放缓的情景做准备。 ​",
-            "source": "新浪网",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ORm9ORUtNVkQxQXN6cWJNZEZRZUZfUVBza2pRVHVCTU5SdzY5UFVONmM4elFLSkZkQ2VTeXhXc3VQY2xUaE9uVG9RYVh3QzNXVnpibXlPaE5BSXhOTGJaVGhPRQ?oc=5"
-          }
-        ]
-      },
-      {
-        "key": "domestic_policy",
-        "label": "国内政策与需求",
-        "headline_count": 1,
-        "macro_path": "国内政策预期 → 信用与需求 → 盈利修复和风险溢价",
-        "a_share_lens": "金融地产、基建、消费与顺周期方向",
-        "watch": [
-          {
-            "code": "A50",
-            "label": "富时A50",
-            "value": "12,690.43 / +0.18%",
-            "state": "fresh"
-          },
-          {
-            "code": "HSI",
-            "label": "恒生指数",
-            "value": "22,196.54 / -1.02%",
-            "state": "fresh"
-          },
-          {
-            "code": "USDCNH",
-            "label": "USD/CNH",
-            "value": "6.6817 / -0.02%",
-            "state": "fresh"
-          }
-        ],
-        "invalidation": "失效条件：若 A50、港股与人民币均未改善，政策标题仍需等待价格和数据验证。",
-        "headlines": [
-          {
-            "title": "世界黄金协会展望2027年黄金市场：货币政策走向成关键变量 金价仍具上行空间",
-            "source": "Moomoo",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0FBN0FkNV9QQVpVVTJoc0Z0bkxNLVB2aUphVzFfVk5SYmp3YXlWOWZZWGF5c3lUd3RaSXE1M2NsWmhmT3o0aFRvSlBvbThURnpiV0tFRnd4dHJoRHoyTmpGeWljX0VlaXZMaFNmNHBxOXVzd2Z1Z3ozbXpLd3ZQV2t0TXpabllpbFhwb1hDamtXY1FBY3dpRGs4Znc5cEVtS2JXMA?oc=5"
-          }
-        ]
       }
     ],
     "methodology": "透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。",
@@ -549,24 +483,24 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-11 13:59",
+    "generated_at": "2026-12-11 19:34",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 406,
-    "matured_1d": 404,
-    "directional_1d": 353,
-    "hit_rate_1d": 64.3,
+    "signal_count": 407,
+    "matured_1d": 405,
+    "directional_1d": 354,
+    "hit_rate_1d": 64.4,
     "average_return": {
-      "1d": -0.302,
+      "1d": -0.303,
       "3d": -0.514,
       "5d": -1.466
     },
     "buckets": [
       {
         "label": "防守",
-        "count": 153,
-        "avg_1d_pct": -0.33
+        "count": 154,
+        "avg_1d_pct": -0.333
       },
       {
         "label": "谨慎防守",
@@ -590,14 +524,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-11 13:59",
-      "slot": "night",
-      "score": "-28",
+      "captured_at": "2026-12-11 19:34",
+      "slot": "overnight",
+      "score": "-26",
       "stance": "防守优先",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-11 19:34",
+        "slot": "overnight",
+        "signal_date": "2026-12-11",
+        "market_asof_date": "2026-12-11",
+        "score": "-26",
+        "stance": "防守优先",
+        "confidence": "中",
+        "sh_close": "3625.23",
+        "sh_pct": "-0.75",
+        "global_avg": "-1.9573",
+        "a50_pct": "0.29580469305523494",
+        "usdcnh": "6.6823",
+        "usdcnh_pct": "-0.011970492735402516",
+        "dxy": "105.1436",
+        "dxy_pct": "-0.5117122299979848",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": -0.75,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": true
+      },
       {
         "captured_at": "2026-12-11 13:59",
         "slot": "night",
@@ -1072,31 +1031,6 @@
         "return_5d": null,
         "direction": -1,
         "hit_1d": false
-      },
-      {
-        "captured_at": "2026-12-07 11:30",
-        "slot": "overnight",
-        "signal_date": "2026-12-07",
-        "market_asof_date": "2026-12-07",
-        "score": "-51",
-        "stance": "防守优先",
-        "confidence": "中",
-        "sh_close": "3618.69",
-        "sh_pct": "-1.24",
-        "global_avg": "-0.5573",
-        "a50_pct": "-0.31804617559290094",
-        "usdcnh": "6.6685",
-        "usdcnh_pct": "0.060019506339559214",
-        "dxy": "105.0007",
-        "dxy_pct": "0.016859872550778476",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,news,us10y,vix",
-        "return_1d": 0.2,
-        "return_3d": 0.43304,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": false
       }
     ],
     "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
@@ -1146,29 +1080,29 @@
     }
   },
   "latest_pulse": {
-    "captured_at": "2026-12-11 13:59",
-    "slot": "night",
+    "captured_at": "2026-12-11 19:34",
+    "slot": "overnight",
     "date": "2026-12-11",
-    "上证指数_close": "3625.23",
-    "深证成指_close": "10666.10",
-    "创业板指_close": "2310.25",
-    "沪深300_close": "3990.11",
-    "科创50_close": "1347.30",
-    "上证指数_pct": "-0.75",
-    "深证成指_pct": "-1.19",
-    "创业板指_pct": "-1.24",
-    "沪深300_pct": "-0.67",
-    "科创50_pct": "-2.87",
-    "amount_yi": "13039.0",
-    "up": "2504",
-    "down": "2955",
-    "flat": "197",
-    "limit_up": "50",
-    "limit_down": "6",
-    "broken": "15",
-    "broken_rate": "23.1",
-    "max_streak": "22",
-    "streak_2plus": "19"
+    "上证指数_close": "3629.10",
+    "深证成指_close": "10684.36",
+    "创业板指_close": "2316.96",
+    "沪深300_close": "3989.75",
+    "科创50_close": "1347.97",
+    "上证指数_pct": "-0.65",
+    "深证成指_pct": "-1.03",
+    "创业板指_pct": "-0.96",
+    "沪深300_pct": "-0.68",
+    "科创50_pct": "-2.82",
+    "amount_yi": "17142.1",
+    "up": "",
+    "down": "",
+    "flat": "",
+    "limit_up": "",
+    "limit_down": "",
+    "broken": "",
+    "broken_rate": "",
+    "max_streak": "",
+    "streak_2plus": ""
   },
   "sectors": {
     "date": "2026-12-11",
