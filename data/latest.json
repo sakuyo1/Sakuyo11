@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13 17:40",
+  "generated_at": "2026-12-13 23:50",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-13 17:40",
-    "slot": "overnight",
-    "slot_label": "外围收盘",
+    "checked_at": "2026-12-13 23:50",
+    "slot": "open",
+    "slot_label": "开盘脉搏",
     "target_date": "2026-12-13",
     "market_data_date": "2026-12-11",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 17:40",
+    "generated_at": "2026-12-13 23:50",
     "markets": [
       {
         "code": "SPX",
@@ -195,8 +195,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 17:40",
-    "score": -9,
+    "generated_at": "2026-12-13 23:50",
+    "score": -11,
     "stance": "谨慎防守",
     "color": "#3b9b68",
     "confidence": "中",
@@ -252,8 +252,8 @@
       },
       {
         "label": "新闻语气",
-        "value": "正向词 0 / 风险词 3",
-        "contribution": -6,
+        "value": "正向词 0 / 风险词 5",
+        "contribution": -8,
         "note": "标题关键词只做低权重提示，不代替事实核验"
       }
     ],
@@ -262,8 +262,8 @@
     ],
     "news_tone": {
       "positive_hits": 0,
-      "negative_hits": 3,
-      "score": -6
+      "negative_hits": 5,
+      "score": -8
     },
     "news": [
       {
@@ -271,6 +271,12 @@
         "source": "财联社",
         "published": "Sat, 12 Dec 2026 23:15:53 GMT",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVDJZT1Z4UzUxcEVZWW9aZjVQSi1wcy1ocXdCOXNPc3dmc0VkbExXcmoxMUMzMDREM1JRSUpFRGJMN3dURU9qRg?oc=5"
+      },
+      {
+        "title": "“超级央行周”来袭！三大央行利率决议、美国四大重磅数据来袭，美联储明年第三次加息预期升温",
+        "source": "FX168财经",
+        "published": "Sun, 13 Dec 2026 02:40:13 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0g2SWYtTGs4Y3NEUHk2RzF0Nk5yT2ZlUTJ0NFNmRVlVU1Y1OE4tTkkxd0ZBaUR3OE9oSkdXNVMxSzVnQzBfdS1VZ21YTlUtVlFhb0h2M0JiRGNNclkya3dvZ3ZncWlxenpaSmJTbzJDaFpkVUZqWkdBMFhKNHVna3NUUVNmUlg1RkpCRDN3WUY?oc=5"
       },
       {
         "title": "日经225 (.N225)讨论区- 股票评论- 股吧交流社区",
@@ -285,23 +291,23 @@
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
       },
       {
-        "title": "“超级央行周”来袭！三大央行利率决议、美国四大重磅数据来袭，美联储明年第三次加息预期升温",
-        "source": "FX168财经",
-        "published": "Sun, 13 Dec 2026 02:40:13 GMT",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0g2SWYtTGs4Y3NEUHk2RzF0Nk5yT2ZlUTJ0NFNmRVlVU1Y1OE4tTkkxd0ZBaUR3OE9oSkdXNVMxSzVnQzBfdS1VZ21YTlUtVlFhb0h2M0JiRGNNclkya3dvZ3ZncWlxenpaSmJTbzJDaFpkVUZqWkdBMFhKNHVna3NUUVNmUlg1RkpCRDN3WUY?oc=5"
-      },
-      {
         "title": "黄金、白银，“过山车”！",
         "source": "Moomoo",
         "published": "Sun, 13 Dec 2026 05:36:06 GMT",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QTURQaUN4SnZYSmN3WHhSSTRSUlJGakVkTmxRa19mQ3VTZUNNRnpSbXdpUGJ2alZQTmdCQkZnY3NQYW1CQ3l6b0RVaE1BQ21FeHJ4MDdqZWRLdzVX?oc=5"
+      },
+      {
+        "title": "央行动态：英欧日央行下周或各加息25基点，美元干预风险同步升温",
+        "source": "币界网",
+        "published": "Sun, 13 Dec 2026 00:22:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzQ2Q2RXdxcXVKS0xxaTlvc19pREltdHcyRTNYRk00ODhvTkxtWm1xaDk4RHhmSEhTN3BIek43VDZHSXJnbi1PTEFJRUNWSWZnX3c?oc=5"
       }
     ],
     "events": [
       {
         "key": "central_bank",
         "label": "央行与利率",
-        "headline_count": 2,
+        "headline_count": 3,
         "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
         "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
         "watch": [
@@ -335,6 +341,46 @@
             "title": "“超级央行周”来袭！三大央行利率决议、美国四大重磅数据来袭，美联储明年第三次加息预期升温",
             "source": "FX168财经",
             "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0g2SWYtTGs4Y3NEUHk2RzF0Nk5yT2ZlUTJ0NFNmRVlVU1Y1OE4tTkkxd0ZBaUR3OE9oSkdXNVMxSzVnQzBfdS1VZ21YTlUtVlFhb0h2M0JiRGNNclkya3dvZ3ZncWlxenpaSmJTbzJDaFpkVUZqWkdBMFhKNHVna3NUUVNmUlg1RkpCRDN3WUY?oc=5"
+          }
+        ]
+      },
+      {
+        "key": "currency",
+        "label": "美元与人民币",
+        "headline_count": 2,
+        "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
+        "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
+        "watch": [
+          {
+            "code": "DXY",
+            "label": "美元指数",
+            "value": "105.49 / -0.18%",
+            "state": "fresh"
+          },
+          {
+            "code": "USDCNH",
+            "label": "USD/CNH",
+            "value": "6.6840 / +0.01%",
+            "state": "fresh"
+          },
+          {
+            "code": "A50",
+            "label": "富时A50",
+            "value": "12,709.80 / +0.42%",
+            "state": "fresh"
+          }
+        ],
+        "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
+        "headlines": [
+          {
+            "title": "【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌",
+            "source": "TradingKey",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
+          },
+          {
+            "title": "央行动态：英欧日央行下周或各加息25基点，美元干预风险同步升温",
+            "source": "币界网",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzQ2Q2RXdxcXVKS0xxaTlvc19pREltdHcyRTNYRk00ODhvTkxtWm1xaDk4RHhmSEhTN3BIek43VDZHSXJnbi1PTEFJRUNWSWZnX3c?oc=5"
           }
         ]
       },
@@ -442,41 +488,6 @@
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QTURQaUN4SnZYSmN3WHhSSTRSUlJGakVkTmxRa19mQ3VTZUNNRnpSbXdpUGJ2alZQTmdCQkZnY3NQYW1CQ3l6b0RVaE1BQ21FeHJ4MDdqZWRLdzVX?oc=5"
           }
         ]
-      },
-      {
-        "key": "currency",
-        "label": "美元与人民币",
-        "headline_count": 1,
-        "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
-        "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
-        "watch": [
-          {
-            "code": "DXY",
-            "label": "美元指数",
-            "value": "105.49 / -0.18%",
-            "state": "fresh"
-          },
-          {
-            "code": "USDCNH",
-            "label": "USD/CNH",
-            "value": "6.6840 / +0.01%",
-            "state": "fresh"
-          },
-          {
-            "code": "A50",
-            "label": "富时A50",
-            "value": "12,709.80 / +0.42%",
-            "state": "fresh"
-          }
-        ],
-        "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
-        "headlines": [
-          {
-            "title": "【美股盘前】美伊冲突推升布油至90美元，沃什鹰派讲话压制市场情绪，存储芯片股普跌",
-            "source": "TradingKey",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0RzVEdvVm13T1VvSmxtVjNUb1lDQ3JsdlFZaEI3d1hLQVA1dzEzOF9QcWFZS2p5YmpsYl9ldUFlZzJnMHU1TkR2V0J4ZjhHanpGLV9zV0haSDRmOFJ4cHJBSExEUXp2VjJFbXJ3ZjI3TmpNOEVWSk0yZ3dYbGdMTGhHX1M5U3F6OVNtOWNtd29mb1Q2TVN1Z1pnLTVKME9CRmZsaUgwbkR4X01GcHViV2ZjUkdRanA2Y210aXdJdENaRWNyY0k0RGc4TEpPWi1odGQ1S1U1WQ?oc=5"
-          }
-        ]
       }
     ],
     "methodology": "透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。",
@@ -484,11 +495,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-13 17:40",
+    "generated_at": "2026-12-13 23:50",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 417,
+    "signal_count": 418,
     "matured_1d": 405,
     "directional_1d": 354,
     "hit_rate_1d": 64.4,
@@ -525,14 +536,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-13 17:40",
-      "slot": "overnight",
-      "score": "-9",
+      "captured_at": "2026-12-13 23:50",
+      "slot": "open",
+      "score": "-11",
       "stance": "谨慎防守",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-13 23:50",
+        "slot": "open",
+        "signal_date": "2026-12-13",
+        "market_asof_date": "2026-12-11",
+        "score": "-11",
+        "stance": "谨慎防守",
+        "confidence": "中",
+        "sh_close": "3625.23",
+        "sh_pct": "-0.75",
+        "global_avg": "0.2527",
+        "a50_pct": "0.4171604645650584",
+        "usdcnh": "6.684",
+        "usdcnh_pct": "0.013466804327344484",
+        "dxy": "105.4948",
+        "dxy_pct": "-0.17940206880107112",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-13 17:40",
         "slot": "overnight",
@@ -999,31 +1035,6 @@
         "usdcnh_pct": "0.02546930948208459",
         "dxy": "104.6962",
         "dxy_pct": "-0.041340659445576744",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.99,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-09 22:36",
-        "slot": "open",
-        "signal_date": "2026-12-09",
-        "market_asof_date": "2026-12-09",
-        "score": "20",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3607.71",
-        "sh_pct": "0.20",
-        "global_avg": "0.1427",
-        "a50_pct": "0.2680584219717508",
-        "usdcnh": "6.6752",
-        "usdcnh_pct": "0.0074909733770889275",
-        "dxy": "104.6025",
-        "dxy_pct": "-0.13080070078623773",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
