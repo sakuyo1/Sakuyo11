@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14 11:52",
+  "generated_at": "2026-12-14 18:00",
   "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
   "status": "ready",
   "minimum_samples": 20,
-  "signal_count": 421,
-  "matured_1d": 419,
+  "signal_count": 422,
+  "matured_1d": 420,
   "directional_1d": 367,
   "hit_rate_1d": 62.1,
   "average_return": {
-    "1d": -0.292,
+    "1d": -0.291,
     "3d": -0.499,
     "5d": -1.455
   },
@@ -26,8 +26,8 @@
     },
     {
       "label": "中性",
-      "count": 59,
-      "avg_1d_pct": -0.32
+      "count": 60,
+      "avg_1d_pct": -0.315
     },
     {
       "label": "谨慎偏多",
@@ -41,14 +41,39 @@
     }
   ],
   "current": {
-    "captured_at": "2026-12-14 11:52",
-    "slot": "night",
-    "score": "5",
-    "stance": "谨慎偏多",
+    "captured_at": "2026-12-14 18:00",
+    "slot": "overnight",
+    "score": "-1",
+    "stance": "中性等待",
     "confidence": "中",
     "health": "markets,us10y,vix"
   },
   "recent": [
+    {
+      "captured_at": "2026-12-14 18:00",
+      "slot": "overnight",
+      "signal_date": "2026-12-14",
+      "market_asof_date": "2026-12-14",
+      "score": "-1",
+      "stance": "中性等待",
+      "confidence": "中",
+      "sh_close": "3630.10",
+      "sh_pct": "0.03",
+      "global_avg": "0.4777",
+      "a50_pct": "-0.19264171798515362",
+      "usdcnh": "6.6976",
+      "usdcnh_pct": "0.1899804035961683",
+      "dxy": "105.7141",
+      "dxy_pct": "0.2095873659863745",
+      "vix": "15.44",
+      "us10y": "4.94",
+      "health": "markets,us10y,vix",
+      "return_1d": 0.03,
+      "return_3d": null,
+      "return_5d": null,
+      "direction": 0,
+      "hit_1d": null
+    },
     {
       "captured_at": "2026-12-14 11:52",
       "slot": "night",
@@ -523,31 +548,6 @@
       "return_5d": null,
       "direction": 0,
       "hit_1d": null
-    },
-    {
-      "captured_at": "2026-12-10 18:24",
-      "slot": "overnight",
-      "signal_date": "2026-12-10",
-      "market_asof_date": "2026-12-10",
-      "score": "19",
-      "stance": "谨慎偏多",
-      "confidence": "中",
-      "sh_close": "3670.94",
-      "sh_pct": "0.99",
-      "global_avg": "0.2727",
-      "a50_pct": "-0.007026130891285565",
-      "usdcnh": "6.6737",
-      "usdcnh_pct": "-0.008989706785722529",
-      "dxy": "104.768",
-      "dxy_pct": "0.17900035188103125",
-      "vix": "15.44",
-      "us10y": "4.94",
-      "health": "markets,us10y,vix",
-      "return_1d": 0.99,
-      "return_3d": 0.262645,
-      "return_5d": null,
-      "direction": 1,
-      "hit_1d": true
     }
   ],
   "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
