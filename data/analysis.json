@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15 11:34",
-  "score": -30,
+  "generated_at": "2026-12-15 18:10",
+  "score": -27,
   "stance": "防守优先",
   "color": "#08783e",
   "confidence": "中",
@@ -9,37 +9,37 @@
   "signals": [
     {
       "label": "A股动量",
-      "value": "上证 -0.17%",
-      "contribution": -1.4,
+      "value": "上证 -0.14%",
+      "contribution": -1.1,
       "note": "反映本地市场价格强弱"
     },
     {
       "label": "市场宽度",
-      "value": "涨 1549 / 跌 3960",
-      "contribution": -8.8,
+      "value": "涨 2161 / 跌 3306",
+      "contribution": -4.2,
       "note": "上涨家数占优时提高风险偏好"
     },
     {
       "label": "短线情绪",
-      "value": "涨停 30 / 跌停 20 / 炸板率 47.4%",
-      "contribution": -4.3,
+      "value": "涨停 40 / 跌停 31 / 炸板率 41.2%",
+      "contribution": -3.7,
       "note": "涨停扩散加分，炸板率过高扣分"
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 -0.68%",
-      "contribution": -4.7,
+      "value": "6 个市场均值 -0.63%",
+      "contribution": -4.4,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.46%",
-      "contribution": -2.8,
+      "value": "富时 A50 -0.02%",
+      "contribution": -0.1,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7028 (+0.07%) / DXY 105.93 (+0.01%)",
+      "value": "USD/CNH 6.7022 (+0.06%) / DXY 105.96 (+0.04%)",
       "contribution": -0.9,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 3",
-      "contribution": -2,
+      "value": "正向词 1 / 风险词 5",
+      "contribution": -8,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -66,9 +66,9 @@
     "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
   ],
   "news_tone": {
-    "positive_hits": 2,
-    "negative_hits": 3,
-    "score": -2
+    "positive_hits": 1,
+    "negative_hits": 5,
+    "score": -8
   },
   "news": [
     {
@@ -78,53 +78,53 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIVENQU1U2LTY1S2ZMSXdiMXJYckNoUWxmY2F0VGpGZ0cwX0VHcDlQVEd3Y2p0MkFDcGxzWE1pSTJTWnlXUURpVVNLX0ZhYl9KVFNMTGtLVjRaQW1KQ1FSZjVR?oc=5"
     },
     {
+      "title": "杨德龙：2027年全球资本市场机遇与风险并存",
+      "source": "大河财立方",
+      "published": "Tue, 15 Dec 2026 07:55:21 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zTnBaakdDR3Y1dm5SVUJuM0RKM0NMck9rSTQtV25raWxOekJnckUzMGVuclZXRUx1VEhwaFEyWi1veVExcENnQTktMmtiN1VfMEdkR1FYOA?oc=5"
+    },
+    {
+      "title": "史上首次！美欧英日将同月加息？ 港美股资讯",
+      "source": "华盛通",
+      "published": "Tue, 15 Dec 2026 08:01:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FdEVyLWVxR3dwX0g5UlhsVFZrVGpGa3R3Q1BwWm5WUWFyOXAtSm1RY2NETHRZRjhZRGlGZXBmSnB1c0pBbmg1RGstc1VyTzhnOU5xeTNiNHVUUGphZVFiSEF3?oc=5"
+    },
+    {
       "title": "全球市场风云突变！黄金自高位急跌逾80美元、美元创21个月新高、美股冲高回落，超级央行周来袭",
-      "source": "新浪网",
-      "published": "Tue, 15 Dec 2026 03:17:30 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWlCUjAwVDNGdk11UDE0eURRMDc1RE5MeGJUT0VXWVdvTzZJYWZ4TWl3cUxwTllFR0h4am91bEVZN05uTy1ZSTh6SjlxcGZ0eHB3VzJNR1RYZEVSbWtRTUx4c2ZEZTExVS1aSF8yMFV0MkxtRC1QdDBUXzhZd3RGMHJn?oc=5"
-    },
-    {
-      "title": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情",
-      "source": "财联社",
-      "published": "Mon, 14 Dec 2026 07:54:38 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVDJZT1Z4UzUxcEVZWW9aZjVQSi1wcy1ocXdCOXNPc3dmc0VkbExXcmoxMUMzMDREM1JRSUpFRGJMN3dURU9qRg?oc=5"
-    },
-    {
-      "title": "12月15日财经早餐：美元走强与高利率预期施压，金价或测试3600关口，明年过剩预期压制油市",
-      "source": "富途牛牛",
-      "published": "Mon, 14 Dec 2026 23:29:54 GMT",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1hsRmpjTnJ5S2RMUVlwbmpJX0pNY2hidjRPVEFnWFNEUTdPWlVmeTNtQ3JOaXhHa1ppNkM1WW9WeTFnZERKdFRoNzgzTjlBMllYVk1WaWVpRE5zX3ZzVXlZRDVBeDFjLU5lR1B3WTdSSDg4SlRlT21TWUR4bUFWbjlXNEQ3R202dXB2cFpmZUxNcEk4QmU1MDNsQ052Z1ZDeEVVMVo5NTdob3BiWHFj?oc=5"
-    },
-    {
-      "title": "黄金暴跌或已接近尾声？知名投行释重大信号:央行疯狂扫货，金价底部正在浮现！_金市直播",
       "source": "黄金网",
-      "published": "Mon, 14 Dec 2026 06:28:01 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQ3htbkZfN3Z6YkFIcEhrR0s4U25aTVVTU2s1MFNhWHpfclk5dDlzeTRHSTc4eDhCcE4wdElFcmRyNnpnT05xNnFudklzbkhhcjNZNUtMaUR3NjZqRHRXTU5xNVlObDhl?oc=5"
+      "published": "Tue, 15 Dec 2026 00:33:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NQlRoN2M0cEZfdXg5dVE0Wk5CUGJaOWs4eWNfT2RfZ3lkSVlDTER6cXU3ZWlmcUM0dWZ4V05PMUI3dkdqWnc4TUpTTnpNenhabF9vRTV5anBIMGM1MFpIaGlPUnN4bmFBLXc?oc=5"
     },
     {
-      "title": "美股前瞻 | 三大股指期货齐涨 英伟达海外GPU改“只租不卖”，Anthropic 3.03亿股限售股解禁在即",
-      "source": "证券之星",
-      "published": "Mon, 14 Dec 2026 12:18:06 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNm1oc3VGbFo4aHI1NHNXYmZyS21yVnd5MjV2VDBxU3c2Tkw4SGV4bUNKZk4zN1FRdEpDOHctQjdmaExqallmYmNiai16U2xIQjZaRzFFVFlySDBXTHczdQ?oc=5"
+      "title": "老实打工难成富豪？面对诡异盘面，兄弟说勇气可嘉|日本央行|美联储|BTC|三巫日|日元_新浪新闻",
+      "source": "手机新浪网",
+      "published": "Tue, 15 Dec 2026 08:27:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XUGMtZHRRT1BkeHE5U3hqaVhVVVBTX2RJc0xoS3JCVjc0aHd5VEI0MEUtamluTGFXNkVUa0tRZjlZU2xJUlRrdWstRjFmbHQ1dThkX0hhN1lRMXZjMkR4b0F1TQ?oc=5"
     },
     {
-      "title": "科技股反弹，日韩股市双双走高，韩国KOSPI指数涨超2%，SK海力士涨超4%",
-      "source": "Sohu",
-      "published": "Mon, 14 Dec 2026 03:52:10 GMT",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnlEelJrRXZZczJ6VE9wWFRFTHFuOFU2NXFlRXlIV2NpanZXaEs5OW9Bd2FZYmpzUXFWVFBJM0NMNTBCNDNBb0dSalFpXzMyQllXOHI4SGhtRHE5MVQ5a0ptYVVvdUEyd1pBbzRQeU5NNVcteGhDWFRDWU5pcGxZdjVITDEyQnBmcTBsbU41N1BqM0NVMzlFQkxMWllwTzhT?oc=5"
+      "title": "美联储刚加完息，欧英日三家央行本周接力：今晚PPI、周四拉加德收官、周五日元利率冲上1995年来最高",
+      "source": "新浪财经",
+      "published": "Tue, 15 Dec 2026 02:15:10 GMT",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JVThUUExhN0RKNExnbk80UnNBMlEzMnI0aGh3WloyOTlJMDBWMHo0YWNGOHAxdlNoSHpzd19JMXc3UUFiNFBpWDYyeFhKeFZCbnlpR0F2cXdMRzBxbEdhb2JvTzVmQWlaYlJKMmlkb3ZzT29ELUE?oc=5"
     },
     {
-      "title": "华尔街重磅看多！奥本海默称看空美股的理由“漏洞百出”，标普500明年或大涨21%",
+      "title": "美联储只是开始！全球三大央行本周恐接连加息",
       "source": "FX168财经",
-      "published": "Mon, 14 Dec 2026 17:39:53 GMT",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TY0VsUlFpZHZuamNRWnRrTS1zYzl5dFl0WWNpNjloUEFIU3dFdHpRM1RkMGZMaHpaNThQYzlDQzZrREt1RVV6OXRQWThWNjk3WUlXby1zd0I3ZFZLNTJmRzZtWjRZSkRoZDNnM0lfdGg?oc=5"
+      "published": "Tue, 15 Dec 2026 08:46:35 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS09PcGhfVkpCZDlLREc5TFpsX0FFSUdRTzFqMExva1o2SEYwYTR0Ynk0U2RtaVFrc0lCVm1aYlFfSnlyVlZwZFM0OEx1WnZxS3Bfc0dIY2d4dEowOXdlZkkxY3laY3U2eFRPVFVWNGY3VXJNU2w3bWVhc3VKZVFnc04zQks?oc=5"
+    },
+    {
+      "title": "黄金反弹还是诱多？关注美国PPI与三大央行会议，提防新一轮抛售_金市直播",
+      "source": "黄金网",
+      "published": "Tue, 15 Dec 2026 06:43:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iQnM0ckpRUXVWNk1PUUR1Vy1uVmVmaTM3ejlNVXpRaHFpcHVHM2ozUllTSlpWd3lpTjhrc2ZiaDBHNEl0ZVc4WHJHR0lMcU44RGlFUktjem9ubmtRLUVkOTlCU0Q5SF83R0E?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 4,
+      "headline_count": 7,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -137,13 +137,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.93 / +0.01%",
+          "value": "105.96 / +0.04%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7028 / +0.07%",
+          "value": "6.7022 / +0.06%",
           "state": "fresh"
         }
       ],
@@ -155,49 +155,49 @@
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIVENQU1U2LTY1S2ZMSXdiMXJYckNoUWxmY2F0VGpGZ0cwX0VHcDlQVEd3Y2p0MkFDcGxzWE1pSTJTWnlXUURpVVNLX0ZhYl9KVFNMTGtLVjRaQW1KQ1FSZjVR?oc=5"
         },
         {
-          "title": "全球市场风云突变！黄金自高位急跌逾80美元、美元创21个月新高、美股冲高回落，超级央行周来袭",
-          "source": "新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWlCUjAwVDNGdk11UDE0eURRMDc1RE5MeGJUT0VXWVdvTzZJYWZ4TWl3cUxwTllFR0h4am91bEVZN05uTy1ZSTh6SjlxcGZ0eHB3VzJNR1RYZEVSbWtRTUx4c2ZEZTExVS1aSF8yMFV0MkxtRC1QdDBUXzhZd3RGMHJn?oc=5"
+          "title": "史上首次！美欧英日将同月加息？ 港美股资讯",
+          "source": "华盛通",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FdEVyLWVxR3dwX0g5UlhsVFZrVGpGa3R3Q1BwWm5WUWFyOXAtSm1RY2NETHRZRjhZRGlGZXBmSnB1c0pBbmg1RGstc1VyTzhnOU5xeTNiNHVUUGphZVFiSEF3?oc=5"
         }
       ]
     },
     {
-      "key": "technology",
-      "label": "科技与产业",
+      "key": "inflation",
+      "label": "通胀与就业",
       "headline_count": 2,
-      "macro_path": "科技盈利与估值 → 全球成长风格 → 风险偏好扩散",
-      "a_share_lens": "半导体、算力、通信与其他高估值成长方向",
+      "macro_path": "通胀与就业数据 → 降息路径与实际利率 → 估值折现率",
+      "a_share_lens": "成长估值、可选消费、资源品与利率敏感板块",
       "watch": [
-        {
-          "code": "NDX",
-          "label": "纳斯达克",
-          "value": "23,308.75 / -1.18%",
-          "state": "fresh"
-        },
-        {
-          "code": "A50",
-          "label": "富时A50",
-          "value": "12,607.12 / -0.46%",
-          "state": "fresh"
-        },
         {
           "code": "US10Y",
           "label": "美债10Y",
           "value": "4.94%",
           "state": "stale"
-        }
-      ],
-      "invalidation": "失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。",
-      "headlines": [
-        {
-          "title": "美股前瞻 | 三大股指期货齐涨 英伟达海外GPU改“只租不卖”，Anthropic 3.03亿股限售股解禁在即",
-          "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNm1oc3VGbFo4aHI1NHNXYmZyS21yVnd5MjV2VDBxU3c2Tkw4SGV4bUNKZk4zN1FRdEpDOHctQjdmaExqallmYmNiai16U2xIQjZaRzFFVFlySDBXTHczdQ?oc=5"
         },
         {
-          "title": "科技股反弹，日韩股市双双走高，韩国KOSPI指数涨超2%，SK海力士涨超4%",
-          "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnlEelJrRXZZczJ6VE9wWFRFTHFuOFU2NXFlRXlIV2NpanZXaEs5OW9Bd2FZYmpzUXFWVFBJM0NMNTBCNDNBb0dSalFpXzMyQllXOHI4SGhtRHE5MVQ5a0ptYVVvdUEyd1pBbzRQeU5NNVcteGhDWFRDWU5pcGxZdjVITDEyQnBmcTBsbU41N1BqM0NVMzlFQkxMWllwTzhT?oc=5"
+          "code": "DXY",
+          "label": "美元指数",
+          "value": "105.96 / +0.04%",
+          "state": "fresh"
+        },
+        {
+          "code": "NDX",
+          "label": "纳斯达克",
+          "value": "23,308.75 / -1.18%",
+          "state": "fresh"
+        }
+      ],
+      "invalidation": "失效条件：若实际利率与美元反向运行，单条数据不应直接外推为持续风格切换。",
+      "headlines": [
+        {
+          "title": "美联储刚加完息，欧英日三家央行本周接力：今晚PPI、周四拉加德收官、周五日元利率冲上1995年来最高",
+          "source": "新浪财经",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JVThUUExhN0RKNExnbk80UnNBMlEzMnI0aGh3WloyOTlJMDBWMHo0YWNGOHAxdlNoSHpzd19JMXc3UUFiNFBpWDYyeFhKeFZCbnlpR0F2cXdMRzBxbEdhb2JvTzVmQWlaYlJKMmlkb3ZzT29ELUE?oc=5"
+        },
+        {
+          "title": "黄金反弹还是诱多？关注美国PPI与三大央行会议，提防新一轮抛售_金市直播",
+          "source": "黄金网",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iQnM0ckpRUXVWNk1PUUR1Vy1uVmVmaTM3ejlNVXpRaHFpcHVHM2ozUllTSlpWd3lpTjhrc2ZiaDBHNEl0ZVc4WHJHR0lMcU44RGlFUktjem9ubmtRLUVkOTlCU0Q5SF83R0E?oc=5"
         }
       ]
     },
@@ -211,13 +211,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "77.39 / -0.17%",
+          "value": "76.92 / -0.77%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,717.16 / +0.75%",
+          "value": "3,728.27 / +1.05%",
           "state": "fresh"
         },
         {
@@ -231,39 +231,39 @@
       "headlines": [
         {
           "title": "全球市场风云突变！黄金自高位急跌逾80美元、美元创21个月新高、美股冲高回落，超级央行周来袭",
-          "source": "新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWlCUjAwVDNGdk11UDE0eURRMDc1RE5MeGJUT0VXWVdvTzZJYWZ4TWl3cUxwTllFR0h4am91bEVZN05uTy1ZSTh6SjlxcGZ0eHB3VzJNR1RYZEVSbWtRTUx4c2ZEZTExVS1aSF8yMFV0MkxtRC1QdDBUXzhZd3RGMHJn?oc=5"
+          "source": "黄金网",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NQlRoN2M0cEZfdXg5dVE0Wk5CUGJaOWs4eWNfT2RfZ3lkSVlDTER6cXU3ZWlmcUM0dWZ4V05PMUI3dkdqWnc4TUpTTnpNenhabF9vRTV5anBIMGM1MFpIaGlPUnN4bmFBLXc?oc=5"
         },
         {
-          "title": "黄金暴跌或已接近尾声？知名投行释重大信号:央行疯狂扫货，金价底部正在浮现！_金市直播",
+          "title": "黄金反弹还是诱多？关注美国PPI与三大央行会议，提防新一轮抛售_金市直播",
           "source": "黄金网",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQ3htbkZfN3Z6YkFIcEhrR0s4U25aTVVTU2s1MFNhWHpfclk5dDlzeTRHSTc4eDhCcE4wdElFcmRyNnpnT05xNnFudklzbkhhcjNZNUtMaUR3NjZqRHRXTU5xNVlObDhl?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iQnM0ckpRUXVWNk1PUUR1Vy1uVmVmaTM3ejlNVXpRaHFpcHVHM2ozUllTSlpWd3lpTjhrc2ZiaDBHNEl0ZVc4WHJHR0lMcU44RGlFUktjem9ubmtRLUVkOTlCU0Q5SF83R0E?oc=5"
         }
       ]
     },
     {
       "key": "currency",
       "label": "美元与人民币",
-      "headline_count": 2,
+      "headline_count": 1,
       "macro_path": "美元与人民币 → 跨境流动性及进口成本 → 外资风险偏好",
       "a_share_lens": "外资敏感权重、航空造纸、出口链与离岸中国资产",
       "watch": [
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.93 / +0.01%",
+          "value": "105.96 / +0.04%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7028 / +0.07%",
+          "value": "6.7022 / +0.06%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,607.12 / -0.46%",
+          "value": "12,608.60 / -0.02%",
           "state": "fresh"
         }
       ],
@@ -271,13 +271,8 @@
       "headlines": [
         {
           "title": "全球市场风云突变！黄金自高位急跌逾80美元、美元创21个月新高、美股冲高回落，超级央行周来袭",
-          "source": "新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWlCUjAwVDNGdk11UDE0eURRMDc1RE5MeGJUT0VXWVdvTzZJYWZ4TWl3cUxwTllFR0h4am91bEVZN05uTy1ZSTh6SjlxcGZ0eHB3VzJNR1RYZEVSbWtRTUx4c2ZEZTExVS1aSF8yMFV0MkxtRC1QdDBUXzhZd3RGMHJn?oc=5"
-        },
-        {
-          "title": "12月15日财经早餐：美元走强与高利率预期施压，金价或测试3600关口，明年过剩预期压制油市",
-          "source": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1hsRmpjTnJ5S2RMUVlwbmpJX0pNY2hidjRPVEFnWFNEUTdPWlVmeTNtQ3JOaXhHa1ppNkM1WW9WeTFnZERKdFRoNzgzTjlBMllYVk1WaWVpRE5zX3ZzVXlZRDVBeDFjLU5lR1B3WTdSSDg4SlRlT21TWUR4bUFWbjlXNEQ3R202dXB2cFpmZUxNcEk4QmU1MDNsQ052Z1ZDeEVVMVo5NTdob3BiWHFj?oc=5"
+          "source": "黄金网",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NQlRoN2M0cEZfdXg5dVE0Wk5CUGJaOWs4eWNfT2RfZ3lkSVlDTER6cXU3ZWlmcUM0dWZ4V05PMUI3dkdqWnc4TUpTTnpNenhabF9vRTV5anBIMGM1MFpIaGlPUnN4bmFBLXc?oc=5"
         }
       ]
     }
