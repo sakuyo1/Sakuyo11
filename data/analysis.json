@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16 05:29",
-  "score": -31,
+  "generated_at": "2026-12-16 07:42",
+  "score": -28,
   "stance": "防守优先",
   "color": "#08783e",
   "confidence": "中",
@@ -39,8 +39,8 @@
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7069 (+0.13%) / DXY 105.74 (-0.17%)",
-      "contribution": -0.7,
+      "value": "USD/CNH 6.7053 (+0.00%) / DXY 105.82 (+0.00%)",
+      "contribution": -0.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 1 / 风险词 5",
-      "contribution": -8,
+      "value": "正向词 0 / 风险词 3",
+      "contribution": -6,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -66,9 +66,9 @@
     "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
   ],
   "news_tone": {
-    "positive_hits": 1,
-    "negative_hits": 5,
-    "score": -8
+    "positive_hits": 0,
+    "negative_hits": 3,
+    "score": -6
   },
   "news": [
     {
@@ -78,22 +78,10 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa1NuWlJ0UUh4Z0kzclZNcUg2N2xTaVRwYXpMcnBaX0E0akVzQTJrY29qUHdFbTI0VU1NQjg4LTVFQ05MVy1FYlFXMzU5NnFscE1KYVNKcTVBcE81WlhiekdFeWpmeHB6clBhSHp0cEI2YlBSWjBxb00tN2dOX1ZDcExFd1EwVXBjQ2dwbA?oc=5"
     },
     {
-      "title": "大摩2027年展望：美联储或加息三次美元升至108 美债收益率触及5.1% 美股盈利增长14%_滚动新闻",
-      "source": "证券之星",
-      "published": "Tue, 15 Dec 2026 14:44:57 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NS19pal81cmtLNWh6dG1udjVyM0plVE5aV2dQOERxdEFlaFBjNUkxMk90Z0t0b1FzMVE0cUhYT3N3TDduN3dtdkktcnBZRGwxSlo1ekp4U19nWXFjT3pxS05KQTY?oc=5"
-    },
-    {
       "title": "杨德龙：2027年全球资本市场机遇与风险并存",
       "source": "大河财立方",
       "published": "Tue, 15 Dec 2026 07:55:21 GMT",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aT2FXODVNVU9oVV9QMHhIYTFzMXRrUDJYMWV2ci1rdXNvbGdpUFJKd3FEZE9mbGVILTZvdGtuOEFJb1VCeXFpMmhBZlZBaEU3TzZacURNNklwRlZlWFhZOHB2cDQ1emh4dUE?oc=5"
-    },
-    {
-      "title": "全球市场风云突变！黄金自高位急跌逾80美元、美元创21个月新高、美股冲高回落，超级央行周来袭",
-      "source": "黄金网",
-      "published": "Tue, 15 Dec 2026 00:33:01 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NQlRoN2M0cEZfdXg5dVE0Wk5CUGJaOWs4eWNfT2RfZ3lkSVlDTER6cXU3ZWlmcUM0dWZ4V05PMUI3dkdqWnc4TUpTTnpNenhabF9vRTV5anBIMGM1MFpIaGlPUnN4bmFBLXc?oc=5"
     },
     {
       "title": "史上首次！美欧英日将同月加息？ 港美股资讯",
@@ -102,10 +90,16 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FdEVyLWVxR3dwX0g5UlhsVFZrVGpGa3R3Q1BwWm5WUWFyOXAtSm1RY2NETHRZRjhZRGlGZXBmSnB1c0pBbmg1RGstc1VyTzhnOU5xeTNiNHVUUGphZVFiSEF3?oc=5"
     },
     {
-      "title": "BiyaPay研究院观察｜美股全线回落、港股大模型走强，本周美光财报与零售数据怎么看？",
-      "source": "中华网",
-      "published": "Tue, 15 Dec 2026 06:45:19 GMT",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LRkJmOHExSTQwWTRoU0pDVHNDRDFfaEwtUHFnU0M1bzRpQmdFTDJFeVFhZS1oaExWakpRMmZ5dHJFTEw0QkgzcXRLdGxUaTRyekpWeDFudkpNZDZuRTdEZHpzYkl1YUlROUg0UQ?oc=5"
+      "title": "美股重现2018年第四季度行情？投资者期待鲍威尔式转向再度救市-市场参考",
+      "source": "金十数据",
+      "published": "Tue, 15 Dec 2026 09:03:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01cHlWM2lDcUlOM3JvRVkwZUhWOEhfbFhLMEhrd1dETTdfWkl4cW1Qblhpa1l6cm1rdGJkbWRTbFZ1SmRNNXFyODVmRjl6bVE?oc=5"
+    },
+    {
+      "title": "全球市场风云突变！黄金自高位急跌逾80美元、美元创21个月新高、美股冲高回落，超级央行周来袭",
+      "source": "黄金网",
+      "published": "Tue, 15 Dec 2026 00:33:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NQlRoN2M0cEZfdXg5dVE0Wk5CUGJaOWs4eWNfT2RfZ3lkSVlDTER6cXU3ZWlmcUM0dWZ4V05PMUI3dkdqWnc4TUpTTnpNenhabF9vRTV5anBIMGM1MFpIaGlPUnN4bmFBLXc?oc=5"
     },
     {
       "title": "A股盘前播报 | 美股跌超1% 央行9000亿逆回购 电脑均价涨34.8% 提供者 智通财经",
@@ -114,17 +108,23 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FMGJKN2R0MXZiNHIxUXgzYXl3NUdIaU1LQ0FFdFRjVlpkbTdtX051aHZlaVByM2FQYmctZjFadFRQUGZfUzNEdFFJVVd1NV9UYnE3ZkhFWG1iR1BFVHZhS241Ml9sTG5YbE5CczROUi0?oc=5"
     },
     {
-      "title": "美联储只是开始！全球三大央行本周恐接连加息",
-      "source": "FX168财经",
-      "published": "Tue, 15 Dec 2026 08:46:35 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS09PcGhfVkpCZDlLREc5TFpsX0FFSUdRTzFqMExva1o2SEYwYTR0Ynk0U2RtaVFrc0lCVm1aYlFfSnlyVlZwZFM0OEx1WnZxS3Bfc0dIY2d4dEowOXdlZkkxY3laY3U2eFRPVFVWNGY3VXJNU2w3bWVhc3VKZVFnc04zQks?oc=5"
+      "title": "BiyaPay研究院观察｜美股全线回落、港股大模型走强，本周美光财报与零售数据怎么看？",
+      "source": "中华网",
+      "published": "Tue, 15 Dec 2026 06:45:19 GMT",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LRkJmOHExSTQwWTRoU0pDVHNDRDFfaEwtUHFnU0M1bzRpQmdFTDJFeVFhZS1oaExWakpRMmZ5dHJFTEw0QkgzcXRLdGxUaTRyekpWeDFudkpNZDZuRTdEZHpzYkl1YUlROUg0UQ?oc=5"
+    },
+    {
+      "title": "银价亚市暂报42.40美元，美联储鹰派与美元走强施压",
+      "source": "证券之星",
+      "published": "Tue, 15 Dec 2026 04:19:09 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xUnBwVDJOV3hSRktBZkctSGRKYjNhWUo0SmU1aEh6YWFkejdjTWRjYm5CV0dDNjZhWXJ1QlhyUi1xakJkY2NHcmdhOHNUdFlmOWczRng3YlN0M1V0OUdya2s0bm8?oc=5"
     }
   ],
   "events": [
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 6,
+      "headline_count": 5,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -137,13 +137,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.74 / -0.17%",
+          "value": "105.82 / +0.00%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7069 / +0.13%",
+          "value": "6.7053 / +0.00%",
           "state": "fresh"
         }
       ],
@@ -155,9 +155,9 @@
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa1NuWlJ0UUh4Z0kzclZNcUg2N2xTaVRwYXpMcnBaX0E0akVzQTJrY29qUHdFbTI0VU1NQjg4LTVFQ05MVy1FYlFXMzU5NnFscE1KYVNKcTVBcE81WlhiekdFeWpmeHB6clBhSHp0cEI2YlBSWjBxb00tN2dOX1ZDcExFd1EwVXBjQ2dwbA?oc=5"
         },
         {
-          "title": "大摩2027年展望：美联储或加息三次美元升至108 美债收益率触及5.1% 美股盈利增长14%_滚动新闻",
-          "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NS19pal81cmtLNWh6dG1udjVyM0plVE5aV2dQOERxdEFlaFBjNUkxMk90Z0t0b1FzMVE0cUhYT3N3TDduN3dtdkktcnBZRGwxSlo1ekp4U19nWXFjT3pxS05KQTY?oc=5"
+          "title": "史上首次！美欧英日将同月加息？ 港美股资讯",
+          "source": "华盛通",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FdEVyLWVxR3dwX0g5UlhsVFZrVGpGa3R3Q1BwWm5WUWFyOXAtSm1RY2NETHRZRjhZRGlGZXBmSnB1c0pBbmg1RGstc1VyTzhnOU5xeTNiNHVUUGphZVFiSEF3?oc=5"
         }
       ]
     },
@@ -171,13 +171,13 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "105.74 / -0.17%",
+          "value": "105.82 / +0.00%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7069 / +0.13%",
+          "value": "6.7053 / +0.00%",
           "state": "fresh"
         },
         {
@@ -190,14 +190,14 @@
       "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
       "headlines": [
         {
-          "title": "大摩2027年展望：美联储或加息三次美元升至108 美债收益率触及5.1% 美股盈利增长14%_滚动新闻",
-          "source": "证券之星",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NS19pal81cmtLNWh6dG1udjVyM0plVE5aV2dQOERxdEFlaFBjNUkxMk90Z0t0b1FzMVE0cUhYT3N3TDduN3dtdkktcnBZRGwxSlo1ekp4U19nWXFjT3pxS05KQTY?oc=5"
-        },
-        {
           "title": "全球市场风云突变！黄金自高位急跌逾80美元、美元创21个月新高、美股冲高回落，超级央行周来袭",
           "source": "黄金网",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NQlRoN2M0cEZfdXg5dVE0Wk5CUGJaOWs4eWNfT2RfZ3lkSVlDTER6cXU3ZWlmcUM0dWZ4V05PMUI3dkdqWnc4TUpTTnpNenhabF9vRTV5anBIMGM1MFpIaGlPUnN4bmFBLXc?oc=5"
+        },
+        {
+          "title": "银价亚市暂报42.40美元，美联储鹰派与美元走强施压",
+          "source": "证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xUnBwVDJOV3hSRktBZkctSGRKYjNhWUo0SmU1aEh6YWFkejdjTWRjYm5CV0dDNjZhWXJ1QlhyUi1xakJkY2NHcmdhOHNUdFlmOWczRng3YlN0M1V0OUdya2s0bm8?oc=5"
         }
       ]
     },
@@ -246,13 +246,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "75.97 / -2.00%",
+          "value": "75.54 / -0.20%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,732.99 / +1.18%",
+          "value": "3,718.62 / -0.52%",
           "state": "fresh"
         },
         {
