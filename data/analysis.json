@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21 01:24",
-  "score": -2,
+  "generated_at": "2026-12-21 09:16",
+  "score": -3,
   "stance": "中性等待",
   "color": "#8c959f",
   "confidence": "中",
@@ -27,20 +27,20 @@
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +1.14%",
-      "contribution": 8.0,
+      "value": "6 个市场均值 +1.04%",
+      "contribution": 7.3,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 +0.23%",
-      "contribution": 1.4,
+      "value": "富时 A50 +0.16%",
+      "contribution": 0.9,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.7109 (-0.02%) / DXY 106.44 (+0.34%)",
-      "contribution": -1.5,
+      "value": "USD/CNH 6.7086 (-0.05%) / DXY 106.28 (-0.10%)",
+      "contribution": 1.1,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 0 / 风险词 2",
-      "contribution": -4,
+      "value": "正向词 0 / 风险词 3",
+      "contribution": -6,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,10 +67,16 @@
   ],
   "news_tone": {
     "positive_hits": 0,
-    "negative_hits": 2,
-    "score": -4
+    "negative_hits": 3,
+    "score": -6
   },
   "news": [
+    {
+      "title": "全球央行加息节奏分化，2027资产配置转向",
+      "source": "凤凰网财经",
+      "published": "Sun, 20 Dec 2026 22:51:21 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDV19uMmc3Q19rR0JEUl9OUWFYUDYwRV9ueVh2cjdRc21TUFc5dFVra0EwX3ZYRHRhZ25Qa3pCZGFTeDd4VGE4enZXbUZPdy1X?oc=5"
+    },
     {
       "title": "地缘扰动与鹰派表态，高利率下的年末拉锯_趋势策略_研报",
       "source": "证券之星",
@@ -106,7 +112,7 @@
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 2,
+      "headline_count": 3,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -119,27 +125,27 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.44 / +0.34%",
+          "value": "106.28 / -0.10%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.7109 / -0.02%",
+          "value": "6.7086 / -0.05%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
+          "title": "全球央行加息节奏分化，2027资产配置转向",
+          "source": "凤凰网财经",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDV19uMmc3Q19rR0JEUl9OUWFYUDYwRV9ueVh2cjdRc21TUFc5dFVra0EwX3ZYRHRhZ25Qa3pCZGFTeDd4VGE4enZXbUZPdy1X?oc=5"
+        },
+        {
           "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
           "source": "大河财立方",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XU2dEOXBReHVYX0Q3TVRybU11bTBLWEQxdldrSk1mWUhQUmtQS3ZkbGdrU3VNLXFKY0pfdEwxbm85M3RXRkpJMDBkVjFZYk1OQXRsUzdtRQ?oc=5"
-        },
-        {
-          "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-          "source": "yeeyi",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZXZmWmVfUjRILU9ZZm1jMWpWcmp3MzcwVG1MQ3hHYWtud3VjMDNqT0x6VGp4RFQtbEVEdWx0dU8wNHU4WlMyRDJ1NVFMNjd1Z2JuSUhn?oc=5"
         }
       ]
     },
@@ -159,7 +165,7 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.44 / +0.34%",
+          "value": "106.28 / -0.10%",
           "state": "fresh"
         },
         {
@@ -194,13 +200,13 @@
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,672.32 / -1.67%",
+          "value": "3,687.43 / +0.26%",
           "state": "fresh"
         },
         {
           "code": "WTI",
           "label": "原油",
-          "value": "81.10 / +0.24%",
+          "value": "81.18 / +0.61%",
           "state": "fresh"
         }
       ],
