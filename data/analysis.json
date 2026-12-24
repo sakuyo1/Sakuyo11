@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24 16:37",
-  "score": -26,
+  "generated_at": "2026-12-24 18:50",
+  "score": -25,
   "stance": "防守优先",
   "color": "#08783e",
   "confidence": "中",
@@ -33,14 +33,14 @@
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.36%",
-      "contribution": -2.2,
+      "value": "富时 A50 -0.01%",
+      "contribution": -0.1,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6840 (-0.38%) / DXY 106.35 (+0.02%)",
-      "contribution": 4.4,
+      "value": "USD/CNH 6.6827 (-0.39%) / DXY 106.27 (-0.06%)",
+      "contribution": 5.0,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "label": "新闻语气",
-      "value": "正向词 2 / 风险词 5",
-      "contribution": -6,
+      "value": "正向词 2 / 风险词 6",
+      "contribution": -8,
       "note": "标题关键词只做低权重提示，不代替事实核验"
     }
   ],
@@ -67,10 +67,16 @@
   ],
   "news_tone": {
     "positive_hits": 2,
-    "negative_hits": 5,
-    "score": -6
+    "negative_hits": 6,
+    "score": -8
   },
   "news": [
+    {
+      "title": "日央行：AI是影响加息步伐及时机关键因素美股US Stocks Quote - 外围新闻内容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "published": "Thu, 24 Dec 2026 06:22:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVFFVjlOb1pEQm43OHlJZE1oRGg3QUVIdGN1czByWmlGbXd1UnAtZHNZSXVCTlp3RkRJbklMWHBKWWJsdlpOY29XNlRZUVlIeDUxWkxfa1VyZmJldzc2Q0R2NzVWM0hnbWI4S0VmRGlpNXFoTWdlUnBVOTM0UVNMX1R0SHhHOVd5?oc=5"
+    },
     {
       "title": "【华西海外策略】重要央行加息落地，全球部分市场反弹",
       "source": "新浪财经",
@@ -118,7 +124,7 @@
     {
       "key": "central_bank",
       "label": "央行与利率",
-      "headline_count": 4,
+      "headline_count": 5,
       "macro_path": "政策利率预期 → 美债收益率与美元 → 全球流动性",
       "a_share_lens": "高估值成长、券商、地产与人民币敏感资产",
       "watch": [
@@ -131,27 +137,27 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.35 / +0.02%",
+          "value": "106.27 / -0.06%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6840 / -0.38%",
+          "value": "6.6827 / -0.39%",
           "state": "fresh"
         }
       ],
       "invalidation": "失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。",
       "headlines": [
         {
+          "title": "日央行：AI是影响加息步伐及时机关键因素美股US Stocks Quote - 外围新闻内容Golbal News Content",
+          "source": "AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVFFVjlOb1pEQm43OHlJZE1oRGg3QUVIdGN1czByWmlGbXd1UnAtZHNZSXVCTlp3RkRJbklMWHBKWWJsdlpOY29XNlRZUVlIeDUxWkxfa1VyZmJldzc2Q0R2NzVWM0hnbWI4S0VmRGlpNXFoTWdlUnBVOTM0UVNMX1R0SHhHOVd5?oc=5"
+        },
+        {
           "title": "【华西海外策略】重要央行加息落地，全球部分市场反弹",
           "source": "新浪财经",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GRTdHcmFYeXFzWWxOWkFIcjVnOUhsc0h3bnA5Mzl0U1lWRVZWdjQ1MTU2MWhEZjFQR2FKTVhtUHFfcHIzaDVTV21mc1JHM1Vld3hPaDZpZmtlNXlJOTJOVkVySDVCYXUxMTczcHNjaFljM09QYzZESA?oc=5"
-        },
-        {
-          "title": "暴跌30%后，2027黄金能否绝地反击？美联储、央行购金与亚洲买盘的三重博弈",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUElmVGFhMmlEaDN1aDZjUGNseU9RZzU2TE9ueENtNE51MTBTNDNSNnYtbnpHSnB4WnpQck1oZGdMaDllWUU0cU1IRGIxVmlDaFpLVGF2ZEQ0VHpo?oc=5"
         }
       ]
     },
@@ -165,13 +171,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.84 / -0.55%",
+          "value": "81.03 / -0.31%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,669.30 / +1.40%",
+          "value": "3,665.09 / +1.28%",
           "state": "fresh"
         },
         {
@@ -211,7 +217,7 @@
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,685.70 / -0.36%",
+          "value": "12,688.72 / -0.01%",
           "state": "fresh"
         },
         {
@@ -240,19 +246,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.35 / +0.02%",
+          "value": "106.27 / -0.06%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6840 / -0.38%",
+          "value": "6.6827 / -0.39%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,685.70 / -0.36%",
+          "value": "12,688.72 / -0.01%",
           "state": "fresh"
         }
       ],
