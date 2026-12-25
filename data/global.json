@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25 10:35",
+  "generated_at": "2026-12-25 16:50",
   "markets": [
     {
       "code": "SPX",
@@ -82,11 +82,11 @@
       "region": "中国离岸",
       "kind": "future",
       "role": "scored",
-      "close": 12761.7,
-      "pct": 0.565011820330974,
-      "change": 71.70000000000073,
+      "close": 12679.72,
+      "pct": -0.08100866824272135,
+      "change": -10.280000000000655,
       "previous_close": 12690.0,
-      "quote_time": "2026-12-25 10:35:39",
+      "quote_time": "2026-12-25 16:29:55",
       "stale": false
     },
     {
@@ -95,11 +95,11 @@
       "region": "中国离岸",
       "kind": "fx",
       "role": "scored",
-      "close": 6.6809,
-      "pct": 0.03294054232110266,
-      "change": 0.002200000000000202,
+      "close": 6.6845,
+      "pct": 0.08684324793746256,
+      "change": 0.005799999999999805,
       "previous_close": 6.6787,
-      "quote_time": "2026-12-25 10:34:12",
+      "quote_time": "2026-12-25 16:50:46",
       "stale": false
     },
     {
@@ -108,11 +108,11 @@
       "region": "全球",
       "kind": "index",
       "role": "scored",
-      "close": 106.1648,
-      "pct": 0.029491159718664228,
-      "change": 0.03130000000000166,
+      "close": 106.1248,
+      "pct": -0.008197223308381574,
+      "change": -0.008700000000004593,
       "previous_close": 106.1335,
-      "quote_time": "2026-12-25 10:35:40",
+      "quote_time": "2026-12-25 16:48:47",
       "stale": false
     },
     {
