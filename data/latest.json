@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 01:43",
+  "generated_at": "2026-12-29 06:44",
   "status": {
     "schema_version": 1,
-    "checked_at": "2026-12-29 01:43",
-    "slot": "close",
-    "slot_label": "收盘快照",
+    "checked_at": "2026-12-29 06:44",
+    "slot": "night",
+    "slot_label": "夜间校验",
     "target_date": "2026-12-29",
     "market_data_date": "2026-12-28",
     "market_state": "non_trading",
@@ -15,18 +15,18 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2026-12-29 01:43",
+    "generated_at": "2026-12-29 06:44",
     "markets": [
       {
         "code": "SPX",
         "name": "标普 500",
         "region": "美国",
         "kind": "index",
-        "close": 7403.81,
-        "pct": -0.36,
-        "change": -27.12,
+        "close": 7418.97,
+        "pct": -0.16,
+        "change": -11.96,
         "previous_close": 7430.93,
-        "quote_time": "2026-12-28 12:43:40",
+        "quote_time": "2026-12-28 16:36:52",
         "stale": false
       },
       {
@@ -34,11 +34,11 @@
         "name": "纳斯达克",
         "region": "美国",
         "kind": "index",
-        "close": 25000.53,
-        "pct": -0.74,
-        "change": -186.62,
+        "close": 25090.63,
+        "pct": -0.38,
+        "change": -96.52,
         "previous_close": 25187.15,
-        "quote_time": "2026-12-28 12:43:40",
+        "quote_time": "2026-12-28 17:15:59",
         "stale": false
       },
       {
@@ -46,11 +46,11 @@
         "name": "道琼斯",
         "region": "美国",
         "kind": "index",
-        "close": 50498.08,
-        "pct": -0.08,
-        "change": -41.07,
+        "close": 50481.92,
+        "pct": -0.11,
+        "change": -57.23,
         "previous_close": 50539.15,
-        "quote_time": "2026-12-28 12:43:40",
+        "quote_time": "2026-12-28 16:36:55",
         "stale": false
       },
       {
@@ -70,11 +70,11 @@
         "name": "欧洲股票 ETF",
         "region": "欧洲（美股代理）",
         "kind": "ETF proxy",
-        "close": 85.03,
-        "pct": -0.68,
-        "change": -0.58,
+        "close": 85.22,
+        "pct": -0.46,
+        "change": -0.39,
         "previous_close": 85.61,
-        "quote_time": "2026-12-28 12:43:39",
+        "quote_time": "2026-12-28 16:00:01",
         "stale": false
       },
       {
@@ -97,11 +97,11 @@
         "region": "中国离岸",
         "kind": "future",
         "role": "scored",
-        "close": 12566.3,
-        "pct": 0.3858443840869086,
-        "change": 48.29999999999927,
+        "close": 12582.18,
+        "pct": 0.5127017095382769,
+        "change": 64.18000000000029,
         "previous_close": 12518.0,
-        "quote_time": "2026-12-29 01:40:15",
+        "quote_time": "2026-12-29 05:14:59",
         "stale": false
       },
       {
@@ -110,11 +110,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6831,
-        "pct": -0.019448267608168646,
-        "change": -0.001300000000000523,
-        "previous_close": 6.6844,
-        "quote_time": "2026-12-29 01:44:04",
+        "close": 6.6829,
+        "pct": 0.008978944375437337,
+        "change": 0.000600000000000378,
+        "previous_close": 6.6823,
+        "quote_time": "2026-12-29 06:44:26",
         "stale": false
       },
       {
@@ -123,11 +123,11 @@
         "region": "全球",
         "kind": "index",
         "role": "scored",
-        "close": 106.4721,
-        "pct": 0.32224599807217924,
-        "change": 0.34199999999999875,
-        "previous_close": 106.1301,
-        "quote_time": "2026-12-29 01:44:05",
+        "close": 106.4189,
+        "pct": -0.011744654303147417,
+        "change": -0.012500000000002842,
+        "previous_close": 106.4314,
+        "quote_time": "2026-12-29 06:44:23",
         "stale": false
       },
       {
@@ -136,11 +136,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 3599.712,
-        "pct": -1.2885074176652855,
-        "change": -46.98799999999983,
+        "close": 3605.71,
+        "pct": -1.124029944881666,
+        "change": -40.98999999999978,
         "previous_close": 3646.7,
-        "quote_time": "2026-12-29 01:44:08",
+        "quote_time": "2026-12-29 05:59:57",
         "stale": false
       },
       {
@@ -149,11 +149,11 @@
         "region": "全球商品",
         "kind": "future",
         "role": "context",
-        "close": 79.589,
-        "pct": -1.6569875200790896,
-        "change": -1.3410000000000082,
+        "close": 80.058,
+        "pct": -1.0774743605585058,
+        "change": -0.8719999999999999,
         "previous_close": 80.93,
-        "quote_time": "2026-12-29 01:44:07",
+        "quote_time": "2026-12-29 05:59:59",
         "stale": false
       }
     ],
@@ -195,8 +195,8 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2026-12-29 01:43",
-    "score": -43,
+    "generated_at": "2026-12-29 06:44",
+    "score": -40,
     "stance": "防守优先",
     "color": "#08783e",
     "confidence": "中",
@@ -222,20 +222,20 @@
       },
       {
         "label": "外围股市",
-        "value": "6 个市场均值 -0.31%",
-        "contribution": -2.2,
+        "value": "6 个市场均值 -0.19%",
+        "contribution": -1.3,
         "note": "衡量隔夜风险偏好共振"
       },
       {
         "label": "A50 先行",
-        "value": "富时 A50 +0.39%",
-        "contribution": 2.3,
+        "value": "富时 A50 +0.51%",
+        "contribution": 3.1,
         "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6831 (-0.02%) / DXY 106.47 (+0.32%)",
-        "contribution": -1.4,
+        "value": "USD/CNH 6.6829 (+0.01%) / DXY 106.42 (-0.01%)",
+        "contribution": -0.0,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
@@ -267,16 +267,22 @@
     },
     "news": [
       {
+        "title": "美股前瞻| 三大股指期货齐跌美军打击古巴引发避险OpenAI被曝营收增速已放缓_全球市场_财经",
+        "source": "证券之星",
+        "published": "Mon, 28 Dec 2026 12:02:05 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcHJCUmVmb3c5SzNjUTNSbGtaRHl4bFc5TDBHUmFxa1hKdkdqcV82cnBLR2ZkVk45bHNmSThyTml3V2R3Q0lZZWJzckFQa0lvM1VNeFdHYnVkdU1mNE5Oeg?oc=5"
+      },
+      {
         "title": "2027年全球利率格局变了：美联储、欧洲央行和英国央行走向分化",
         "source": "汇通财经",
         "published": "Mon, 28 Dec 2026 10:09:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VWkdSaDB5RnBKQ3ExOV9Gdk9rWFlxY1I1Y0RhY3NIaVh1N21Ra0xBdmJwekdINWMyUC1iR2hZQ0sydW5BQmpiMDJSMFNGbnNKRVNPUU1LQ3U5ZEU?oc=5"
       },
       {
-        "title": "美股前瞻| 三大股指期货齐跌美军打击古巴引发避险OpenAI被曝营收增速已放缓_全球市场_财经",
-        "source": "证券之星",
-        "published": "Mon, 28 Dec 2026 12:02:05 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcHJCUmVmb3c5SzNjUTNSbGtaRHl4bFc5TDBHUmFxa1hKdkdqcV82cnBLR2ZkVk45bHNmSThyTml3V2R3Q0lZZWJzckFQa0lvM1VNeFdHYnVkdU1mNE5Oeg?oc=5"
+        "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
+        "source": "PANews",
+        "published": "Mon, 28 Dec 2026 16:17:54 GMT",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Vkx4MWdpVkxoWFk3QnRwdXJrMEI2dVh1LVhvNllOelZmRVpZQTBwanJnU2x3SDRsSVF6Uko1WjdlTFd5UEk5TEpQMDA1b0VDSXlCT0R3U1Q2RjBMRXFTTFVPLV9yTm1sYWZRQy1Id040TEhsaVpxcWNILTg2cDg?oc=5"
       },
       {
         "title": "海外研选日报1228 | 高盛预计美联储明年1月加息，11月重启降息",
@@ -285,22 +291,10 @@
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUJhNi14cGVtT0NFaFkwaW1MTGtHYTdxUTVOTDRkeGppdjM0YU5zLTdXbDNrWVNnajVHdzU2QXhqY0o2WVdVVzZqU1BfQVQ0a09GeGludTBYWnhfRnVSRGY2Y2Q0WGcyZ1F3YmVqWG44UWFQQlFoWElwaHhHN3E2eVZJdmNxUHJaY2VfYUNkQldIcDlyWTFPbGdEWjI5S1dXMVpB?oc=5"
       },
       {
-        "title": "美联储纪要分歧与全球休市潮：跨年周宏观博弈",
-        "source": "凤凰网",
-        "published": "Mon, 28 Dec 2026 00:27:55 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11TEIwdDZINlVIVFNqc1lwVk1DdnBTV0dLMkpwSjNHZDFPaTVYcldKWFRxT01Da05LTkpEZ1dKRnVXY0dvbFNDVGJjTGM?oc=5"
-      },
-      {
         "title": "美股年度收官战打响！标普500冲刺连续四年两位数涨幅 美联储12月纪要及1830亿美元美债拍卖重磅来袭",
         "source": "证券之星",
         "published": "Mon, 28 Dec 2026 00:00:45 GMT",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cTh1dmdJVUxhMXBQd2ZGS0IyYTdOQWJmXzFWOHRleFFyZExPLVQtZUxYU09VSVFWMFAwSE1XWE5pLXdaUFhsRXBJVHlYN2JlNUlWMjRjTDh5LV8xcHpUOA?oc=5"
-      },
-      {
-        "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
-        "source": "PANews",
-        "published": "Mon, 28 Dec 2026 09:25:33 GMT",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
       },
       {
         "title": "特朗普：美联储是美国的头号敌人 美议员：别卷入又一场战争！(行情)-更新中",
@@ -313,6 +307,12 @@
         "source": "富途牛牛",
         "published": "Mon, 28 Dec 2026 06:24:01 GMT",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFZPc3Jjd3lsY0EzeHJzM0RlWURuM0pTdjREbXpKbWp5Y0FPTU9ta0xSYVlPRnpvQ3ZrSktVel9EZG9tVU90bE1sa0t6Q1BzN3BRYUl4cjdDaVUzWFN1YVpzNVFyUmxRZ1lMMU1QVFNKU1d3emZKMHQ0aldFWHZ3d2NScnFtNlBZY2duOVc3Q0szb3BncVBN?oc=5"
+      },
+      {
+        "title": "本周重要事件与数据预告：美联储会议纪要、经济数据及元旦全球休市安排| EBC金融集团",
+        "source": "EBC Financial Group",
+        "published": "Mon, 28 Dec 2026 02:05:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPX1hTMnlXR0xndFhCcWoyU0RpUl9QWlBRYTRqLTFRSmdqaFdOWHZiZEFjZzBzQ19oa0YtUmFONnlVZzZTQkFYVFpMN01OVDluczFfOHk3bHI?oc=5"
       }
     ],
     "events": [
@@ -332,13 +332,13 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "106.47 / +0.32%",
+            "value": "106.42 / -0.01%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6831 / -0.02%",
+            "value": "6.6829 / +0.01%",
             "state": "fresh"
           }
         ],
@@ -366,33 +366,33 @@
           {
             "code": "DXY",
             "label": "美元指数",
-            "value": "106.47 / +0.32%",
+            "value": "106.42 / -0.01%",
             "state": "fresh"
           },
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6831 / -0.02%",
+            "value": "6.6829 / +0.01%",
             "state": "fresh"
           },
           {
             "code": "A50",
             "label": "富时A50",
-            "value": "12,566.30 / +0.39%",
+            "value": "12,582.18 / +0.51%",
             "state": "fresh"
           }
         ],
         "invalidation": "失效条件：若 DXY 与 USD/CNH 背离，不能把单一汇率波动解释成统一资金方向。",
         "headlines": [
           {
+            "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
+            "source": "PANews",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Vkx4MWdpVkxoWFk3QnRwdXJrMEI2dVh1LVhvNllOelZmRVpZQTBwanJnU2x3SDRsSVF6Uko1WjdlTFd5UEk5TEpQMDA1b0VDSXlCT0R3U1Q2RjBMRXFTTFVPLV9yTm1sYWZRQy1Id040TEhsaVpxcWNILTg2cDg?oc=5"
+          },
+          {
             "title": "美股年度收官战打响！标普500冲刺连续四年两位数涨幅 美联储12月纪要及1830亿美元美债拍卖重磅来袭",
             "source": "证券之星",
             "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cTh1dmdJVUxhMXBQd2ZGS0IyYTdOQWJmXzFWOHRleFFyZExPLVQtZUxYU09VSVFWMFAwSE1XWE5pLXdaUFhsRXBJVHlYN2JlNUlWMjRjTDh5LV8xcHpUOA?oc=5"
-          },
-          {
-            "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
-            "source": "PANews",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
           }
         ]
       },
@@ -412,13 +412,13 @@
           {
             "code": "GOLD",
             "label": "黄金",
-            "value": "3,599.71 / -1.29%",
+            "value": "3,605.71 / -1.12%",
             "state": "fresh"
           },
           {
             "code": "WTI",
             "label": "原油",
-            "value": "79.59 / -1.66%",
+            "value": "80.06 / -1.08%",
             "state": "fresh"
           }
         ],
@@ -437,11 +437,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2026-12-29 01:43",
+    "generated_at": "2026-12-29 06:44",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 495,
+    "signal_count": 496,
     "matured_1d": 478,
     "directional_1d": 410,
     "hit_rate_1d": 60.5,
@@ -478,14 +478,39 @@
       }
     ],
     "current": {
-      "captured_at": "2026-12-29 01:43",
-      "slot": "close",
-      "score": "-43",
+      "captured_at": "2026-12-29 06:44",
+      "slot": "night",
+      "score": "-40",
       "stance": "防守优先",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2026-12-29 06:44",
+        "slot": "night",
+        "signal_date": "2026-12-29",
+        "market_asof_date": "2026-12-28",
+        "score": "-40",
+        "stance": "防守优先",
+        "confidence": "中",
+        "sh_close": "3557.74",
+        "sh_pct": "-0.72",
+        "global_avg": "-0.1856",
+        "a50_pct": "0.5127017095382769",
+        "usdcnh": "6.6829",
+        "usdcnh_pct": "0.008978944375437337",
+        "dxy": "106.4189",
+        "dxy_pct": "-0.011744654303147417",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": -1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2026-12-29 01:43",
         "slot": "close",
@@ -960,31 +985,6 @@
         "return_5d": null,
         "direction": 1,
         "hit_1d": false
-      },
-      {
-        "captured_at": "2026-12-25 02:57",
-        "slot": "night",
-        "signal_date": "2026-12-25",
-        "market_asof_date": "2026-12-24",
-        "score": "13",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3583.72",
-        "sh_pct": "0.14",
-        "global_avg": "0.8644",
-        "a50_pct": "0.07076438140267705",
-        "usdcnh": "6.6817",
-        "usdcnh_pct": "-0.40988493412030813",
-        "dxy": "106.0786",
-        "dxy_pct": "-0.234369562804837",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": null,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": null
       }
     ],
     "disclaimer": "样本量不足时不展示结论；历史表现不代表未来收益。"
