@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29 19:30",
-  "score": -35,
-  "stance": "防守优先",
-  "color": "#08783e",
+  "generated_at": "2026-12-29 23:45",
+  "score": 11,
+  "stance": "谨慎偏多",
+  "color": "#e05a47",
   "confidence": "中",
-  "summary": "内部市场与外围压力形成负向共振，先控制暴露并等待风险指标回落。",
+  "summary": "风险偏好略占优，但信号并未形成全面共振。",
   "signals": [
     {
       "label": "A股动量",
-      "value": "上证 -0.72%",
-      "contribution": -5.8,
+      "value": "上证 +0.25%",
+      "contribution": 2.0,
       "note": "反映本地市场价格强弱"
     },
     {
       "label": "市场宽度",
-      "value": "涨 747 / 跌 4846",
-      "contribution": -14.7,
+      "value": "涨 3505 / 跌 1985",
+      "contribution": 5.5,
       "note": "上涨家数占优时提高风险偏好"
     },
     {
       "label": "短线情绪",
-      "value": "涨停 24 / 跌停 66 / 炸板率 38.5%",
-      "contribution": -11.8,
+      "value": "涨停 60 / 跌停 15 / 炸板率 20.0%",
+      "contribution": 5.0,
       "note": "涨停扩散加分，炸板率过高扣分"
     },
     {
       "label": "外围股市",
-      "value": "6 个市场均值 +0.13%",
-      "contribution": 0.9,
+      "value": "6 个市场均值 +0.20%",
+      "contribution": 1.4,
       "note": "衡量隔夜风险偏好共振"
     },
     {
       "label": "A50 先行",
-      "value": "富时 A50 -0.08%",
-      "contribution": -0.5,
+      "value": "富时 A50 -0.01%",
+      "contribution": -0.0,
       "note": "离岸期货只作低权重先行确认，避免重复计算 A 股现货动量"
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6739 (-0.13%) / DXY 106.32 (-0.11%)",
-      "contribution": 2.0,
+      "value": "USD/CNH 6.6728 (-0.14%) / DXY 106.42 (-0.01%)",
+      "contribution": 1.8,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -63,7 +63,7 @@
     }
   ],
   "advice": [
-    "研究上优先压力测试与回撤控制，避免仅凭单条利好逆势下注。"
+    "保留进攻观察清单，同时以市场宽度和外围指数是否续强作为确认条件。"
   ],
   "news_tone": {
     "positive_hits": 0,
@@ -74,20 +74,14 @@
     {
       "title": "反常的2026年！黄金避险光环褪色，走势越来越像股票-市场参考",
       "source": "金十数据",
-      "published": "Tue, 29 Dec 2026 05:37:52 GMT",
+      "published": "Tue, 29 Dec 2026 06:08:44 GMT",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYMS1RaUF4MGd0b2htX3lEWHhUWGJpcVZUemJfZmQteWlIN1ZoLUtRWGpPRGZST0tCZFlPWGNHVXZ5UjM3ajZucXJSTDZJenM?oc=5"
-    },
-    {
-      "title": "美股前瞻| 三大股指期货齐跌美军打击古巴引发避险OpenAI被曝营收增速已放缓_全球市场_财经",
-      "source": "证券之星",
-      "published": "Mon, 28 Dec 2026 12:02:05 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcHJCUmVmb3c5SzNjUTNSbGtaRHl4bFc5TDBHUmFxa1hKdkdqcV82cnBLR2ZkVk45bHNmSThyTml3V2R3Q0lZZWJzckFQa0lvM1VNeFdHYnVkdU1mNE5Oeg?oc=5"
     },
     {
       "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
       "source": "PANews",
-      "published": "Tue, 29 Dec 2026 01:59:22 GMT",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
+      "published": "Mon, 28 Dec 2026 16:46:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSWtmY2VrS2ZzSGdpa25xWnQtNUE3WjVBQm1Bd3RPMmNlenZDdXZ2WWZ0UTFvQjdveDFqb3RXeXRSQW1fYl82c2FlLUYxQkx5RXpHejNlcTJha2NGaTBXQlprMVJJY0EtUmpValFlb2t4QWNMOXNjQ1h4THRiRmc?oc=5"
     }
   ],
   "events": [
@@ -101,13 +95,13 @@
         {
           "code": "WTI",
           "label": "原油",
-          "value": "80.09 / +0.25%",
+          "value": "80.10 / +0.26%",
           "state": "fresh"
         },
         {
           "code": "GOLD",
           "label": "黄金",
-          "value": "3,603.83 / +0.02%",
+          "value": "3,575.13 / -0.78%",
           "state": "fresh"
         },
         {
@@ -136,19 +130,19 @@
         {
           "code": "DXY",
           "label": "美元指数",
-          "value": "106.32 / -0.11%",
+          "value": "106.42 / -0.01%",
           "state": "fresh"
         },
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6739 / -0.13%",
+          "value": "6.6728 / -0.14%",
           "state": "fresh"
         },
         {
           "code": "A50",
           "label": "富时A50",
-          "value": "12,610.52 / -0.08%",
+          "value": "12,619.10 / -0.01%",
           "state": "fresh"
         }
       ],
@@ -157,7 +151,7 @@
         {
           "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
           "source": "PANews",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSDFqZGlhZ3NNN0VRcG1DME42RWM2ajFUWUNfbkxSMzM5LTNDbEtLYkVrZERjZjJkQzIycVQtX1R5REdsdnNNdFlnNVVVd19tQkhVcGwtQXp1WE1OSWQ0RlVpOEJZcEFyWjNSdHZoOVFlclVoVUMxTzVFdFA4RFE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSWtmY2VrS2ZzSGdpa25xWnQtNUE3WjVBQm1Bd3RPMmNlenZDdXZ2WWZ0UTFvQjdveDFqb3RXeXRSQW1fYl82c2FlLUYxQkx5RXpHejNlcTJha2NGaTBXQlprMVJJY0EtUmpValFlb2t4QWNMOXNjQ1h4THRiRmc?oc=5"
         }
       ]
     }
