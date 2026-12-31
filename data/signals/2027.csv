@@ -1,0 +1,2 @@
+captured_at,slot,signal_date,market_asof_date,score,stance,confidence,sh_close,sh_pct,global_avg,a50_pct,usdcnh,usdcnh_pct,dxy,dxy_pct,vix,us10y,health
+2027-01-01 03:59,night,2027-01-01,2026-12-31,10,谨慎偏多,中,3610.97,0.76,-0.4073,-0.4443495145631027,6.6689,0.12010388986474219,107.4408,0.42369435681739454,15.44,4.94,"markets,us10y,vix"
