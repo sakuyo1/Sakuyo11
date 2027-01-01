@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 19:42",
+  "generated_at": "2027-01-01 23:47",
   "score": 18,
   "stance": "谨慎偏多",
   "color": "#e05a47",
@@ -39,8 +39,8 @@
     },
     {
       "label": "美元与人民币",
-      "value": "USD/CNH 6.6688 (-0.00%) / DXY 107.44 (-0.03%)",
-      "contribution": 0.2,
+      "value": "USD/CNH 6.6675 (-0.02%) / DXY 107.44 (-0.03%)",
+      "contribution": 0.4,
       "note": "美元走弱与人民币走强通常缓解外部流动性压力"
     },
     {
@@ -84,10 +84,10 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5"
     },
     {
-      "title": "2026美股风云：利率、AI与传奇谢幕",
-      "source": "TradingView",
-      "published": "Thu, 31 Dec 2026 12:32:19 GMT",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cHhLRHFTSFhHdXRRY0tNUVVrX0wtUnpKVzVNbEhVX2VlZlVwMHhQZkQtSHVHbjVZLUNKM2xiSDR3SFNXZ2M1emtHV0tVcnN6YlZmTG1pYTBicEd4UXM3RDF3Nk5VaTd6Vl9j?oc=5"
+      "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+      "source": "富途牛牛",
+      "published": "Fri, 01 Jan 2027 08:14:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5"
     },
     {
       "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
@@ -119,7 +119,7 @@
         {
           "code": "USDCNH",
           "label": "USD/CNH",
-          "value": "6.6688 / -0.00%",
+          "value": "6.6675 / -0.02%",
           "state": "fresh"
         }
       ],

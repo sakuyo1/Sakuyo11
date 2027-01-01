@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01 19:42",
+  "generated_at": "2027-01-01 23:47",
   "status": {
     "schema_version": 1,
-    "checked_at": "2027-01-01 19:42",
-    "slot": "midday",
-    "slot_label": "午间脉搏",
+    "checked_at": "2027-01-01 23:47",
+    "slot": "close",
+    "slot_label": "收盘快照",
     "target_date": "2027-01-01",
     "market_data_date": "2026-12-31",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2027-01-01 19:42",
+    "generated_at": "2027-01-01 23:47",
     "markets": [
       {
         "code": "SPX",
@@ -110,11 +110,11 @@
         "region": "中国离岸",
         "kind": "fx",
         "role": "scored",
-        "close": 6.6688,
-        "pct": -0.004498358099291888,
-        "change": -0.000300000000000189,
+        "close": 6.6675,
+        "pct": -0.023991243196230805,
+        "change": -0.0015999999999998238,
         "previous_close": 6.6691,
-        "quote_time": "2027-01-01 19:42:45",
+        "quote_time": "2027-01-01 20:17:42",
         "stale": false
       },
       {
@@ -127,7 +127,7 @@
         "pct": -0.03219401265801558,
         "change": -0.03459999999999752,
         "previous_close": 107.4734,
-        "quote_time": "2027-01-01 13:31:43",
+        "quote_time": "2027-01-01 13:31:41",
         "stale": false
       },
       {
@@ -195,7 +195,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2027-01-01 19:42",
+    "generated_at": "2027-01-01 23:47",
     "score": 18,
     "stance": "谨慎偏多",
     "color": "#e05a47",
@@ -234,8 +234,8 @@
       },
       {
         "label": "美元与人民币",
-        "value": "USD/CNH 6.6688 (-0.00%) / DXY 107.44 (-0.03%)",
-        "contribution": 0.2,
+        "value": "USD/CNH 6.6675 (-0.02%) / DXY 107.44 (-0.03%)",
+        "contribution": 0.4,
         "note": "美元走弱与人民币走强通常缓解外部流动性压力"
       },
       {
@@ -279,10 +279,10 @@
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5"
       },
       {
-        "title": "2026美股风云：利率、AI与传奇谢幕",
-        "source": "TradingView",
-        "published": "Thu, 31 Dec 2026 12:32:19 GMT",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cHhLRHFTSFhHdXRRY0tNUVVrX0wtUnpKVzVNbEhVX2VlZlVwMHhQZkQtSHVHbjVZLUNKM2xiSDR3SFNXZ2M1emtHV0tVcnN6YlZmTG1pYTBicEd4UXM3RDF3Nk5VaTd6Vl9j?oc=5"
+        "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+        "source": "富途牛牛",
+        "published": "Fri, 01 Jan 2027 08:14:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5"
       },
       {
         "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi",
@@ -314,7 +314,7 @@
           {
             "code": "USDCNH",
             "label": "USD/CNH",
-            "value": "6.6688 / -0.00%",
+            "value": "6.6675 / -0.02%",
             "state": "fresh"
           }
         ],
@@ -408,11 +408,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2027-01-01 19:42",
+    "generated_at": "2027-01-01 23:47",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 514,
+    "signal_count": 515,
     "matured_1d": 508,
     "directional_1d": 440,
     "hit_rate_1d": 57.7,
@@ -449,14 +449,39 @@
       }
     ],
     "current": {
-      "captured_at": "2027-01-01 19:42",
-      "slot": "midday",
+      "captured_at": "2027-01-01 23:47",
+      "slot": "close",
       "score": "18",
       "stance": "谨慎偏多",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2027-01-01 23:47",
+        "slot": "close",
+        "signal_date": "2027-01-01",
+        "market_asof_date": "2026-12-31",
+        "score": "18",
+        "stance": "谨慎偏多",
+        "confidence": "中",
+        "sh_close": "3610.97",
+        "sh_pct": "0.76",
+        "global_avg": "-0.2773",
+        "a50_pct": "-0.3945631067961086",
+        "usdcnh": "6.6675",
+        "usdcnh_pct": "-0.023991243196230805",
+        "dxy": "107.4388",
+        "dxy_pct": "-0.03219401265801558",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": 1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2027-01-01 19:42",
         "slot": "midday",
@@ -923,31 +948,6 @@
         "usdcnh_pct": "0.008978944375437337",
         "dxy": "106.4189",
         "dxy_pct": "-0.011744654303147417",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.59,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": -1,
-        "hit_1d": false
-      },
-      {
-        "captured_at": "2026-12-29 01:43",
-        "slot": "close",
-        "signal_date": "2026-12-29",
-        "market_asof_date": "2026-12-28",
-        "score": "-43",
-        "stance": "防守优先",
-        "confidence": "中",
-        "sh_close": "3557.74",
-        "sh_pct": "-0.72",
-        "global_avg": "-0.3106",
-        "a50_pct": "0.3858443840869086",
-        "usdcnh": "6.6831",
-        "usdcnh_pct": "-0.019448267608168646",
-        "dxy": "106.4721",
-        "dxy_pct": "0.32224599807217924",
         "vix": "15.44",
         "us10y": "4.94",
         "health": "markets,us10y,vix",
