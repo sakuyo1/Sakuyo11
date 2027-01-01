@@ -19,7 +19,7 @@
 <a href="https://ychenfen.github.io/a-share-daily/"><img alt="A-Share Pulse 市场天气台" src="assets/social-preview.png"></a>
 
 > [!NOTE]
-> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-31 · 最后检查 `2027-01-01 23:47`（北京时间）
+> **⚪ 休市 / 未开盘** · 目标日未开市或尚未产生行情，最近交易日 2026-12-31 · 最后检查 `2027-01-02 04:05`（北京时间）
 
 [🌐 在线大屏](https://ychenfen.github.io/a-share-daily/) · [一键生成自己的版本](https://github.com/ychenfen/a-share-daily/generate) · [最新 JSON](data/latest.json) · [运行状态](data/status.json) · [完整历史](data/) · [数据字典](docs/DATA_SCHEMA.md) · [自动任务](https://github.com/ychenfen/a-share-daily/actions) · [讨论区](https://github.com/ychenfen/a-share-daily/discussions) · [路线图](ROADMAP.md) · [参与贡献](CONTRIBUTING.md)
 
@@ -48,7 +48,7 @@
 
 ![全球市场与跨市场风险温度](charts/global_dashboard.svg)
 
-> **风险温度 +18 · 谨慎偏多**（置信度：中）
+> **风险温度 +20 · 谨慎偏多**（置信度：中）
 > 风险偏好略占优，但信号并未形成全面共振。
 
 | 市场 | 地区 | 收盘 | 涨跌幅 |
@@ -86,7 +86,7 @@
 | 美元与人民币 | USD/CNH 6.6675 (-0.02%) / DXY 107.44 (-0.03%) | +0.4 | 美元走弱与人民币走强通常缓解外部流动性压力 |
 | 波动压力 | VIX 15.44 | +0.0 | VIX 越高，全球避险需求通常越强 |
 | 利率压力 | 美债 10Y 4.94% | -5.0 | 长端利率偏高时压制高估值资产 |
-| 新闻语气 | 正向词 1 / 风险词 2 | -2.0 | 标题关键词只做低权重提示，不代替事实核验 |
+| 新闻语气 | 正向词 1 / 风险词 1 | +0.0 | 标题关键词只做低权重提示，不代替事实核验 |
 
 ### 事件传导链
 
@@ -95,8 +95,8 @@
 | 事件线索 | 宏观传导 | A 股映射 | 观察指标 | 失效条件 |
 | --- | --- | --- | --- | --- |
 | 央行与利率（3 条） | 政策利率预期 → 美债收益率与美元 → 全球流动性 | 高估值成长、券商、地产与人民币敏感资产 | 美债10Y 4.94%（最近有效值） / 美元指数 107.44 / -0.03%（最新） / USD/CNH 6.6675 / -0.02%（最新） | 失效条件：若美债利率、美元与人民币没有同向确认，标题冲击可能只是短期噪音。 |
+| 商品与成本（2 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 80.74 / +5.74%（最新） / 黄金 3,590.27 / +1.60%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
 | 科技与产业（1 条） | 科技盈利与估值 → 全球成长风格 → 风险偏好扩散 | 半导体、算力、通信与其他高估值成长方向 | 纳斯达克 24,493.17 / -0.96%（最新） / 富时A50 12,824.20 / -0.39%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若纳指走弱、A50 不确认或长端利率继续上行，主题热度不等于趋势。 |
-| 商品与成本（1 条） | 商品价格 → 输入成本与通胀预期 → 企业利润分配 | 能源、化工、有色、航空运输与中下游成本敏感行业 | 原油 80.74 / +5.74%（最新） / 黄金 3,590.27 / +1.60%（最新） / 美债10Y 4.94%（最近有效值） | 失效条件：若现货代理价格未确认标题方向，暂不推断产业链利润迁移。 |
 
 ### 研究观察
 
@@ -104,9 +104,9 @@
 
 ### 新闻雷达
 
-- [美联储，加息大消息！美债收益率站上5%！华尔街大佬喊话美联储：别重蹈十年前的覆辙](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pX3V3aXp0QTMxTk15SUQ2VGx5UW1RTnFIWDVoelRtZzdvNmU0TFlCbktOdUtJTEVYMHhqUTFLUG9kenRJSkJFU2U2cVlNb2lreXAw?oc=5) · 搜狐网
 - [战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆](https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWnhPbElUOTRSTlBCX3cyRDd0ejI5SDBfampFclFTbzg3YVZsekx2Ykx5SDZtclBfM2lMd0gwZmlSUzFkenJjNHVfM0k5SVpQMURfNVVqVUh5eGxfelJuN1NfZElwZjhGeEpwYkZTQQ?oc=5) · 新浪财经
 - [跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？](https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2FiZWJjUVVyaEFTWFlvVXIzV0FIdkx3U3E5bElXc3kzRHNQTGphbXRZOW5VdkozQkdiemNqYzdxbDNOOC0wb2dSR0ptSTV2cnFteG13djhfZUtlZFZESWx6ejF0ZzY1cVNUZHJFYWlELWNwOUlaYjRaSlBuSWRxLW5PaVU1WDhfT0JwT2Jlc0R4cUM2NjZHbWI1MG4?oc=5) · 富途牛牛
+- [看着2026 年黄金跌了20%，回顾这40 年全是红盘\|凯文沃什\|美联储\|黄金_新浪新闻](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRGdVc2RiODdzRUpiVGNIX0tJcUdtX0RuUER4V1laLUNPMFBzbk4yWVBsMmhyRzJXd0N3M0pCTmo5QzY0MGFsUjFGYklEc05XTVpzR285M2hzOFJ1YXEzejRIMA?oc=5) · 新浪网
 - [长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息-yeeyi](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdFZQdHczRUtRUFp4dExlTG1LMVd2TWM5Z3U1RTFTUmRyV0szMXo0Nko0am1aQlZ3NG5VTWV2ZUJqRzZGTkVhV2RoczZsMUNuZ2h0Uk5n?oc=5) · yeeyi
 
 方法：透明规则评分：A股动量、市场宽度、短线情绪、外围股市、A50先行、美元与人民币、VIX、美债10Y和新闻标题低权重语气；黄金与原油只作背景，事件传导链不直接计分。
