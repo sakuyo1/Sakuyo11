@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-02 04:05",
-  "slot": "night",
-  "slot_label": "夜间校验",
+  "checked_at": "2027-01-02 10:41",
+  "slot": "overnight",
+  "slot_label": "外围收盘",
   "target_date": "2027-01-02",
   "market_data_date": "2026-12-31",
   "market_state": "non_trading",
