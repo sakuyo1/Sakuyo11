@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-02 18:43",
-  "slot": "midday",
-  "slot_label": "午间脉搏",
+  "checked_at": "2027-01-02 22:26",
+  "slot": "close",
+  "slot_label": "收盘快照",
   "target_date": "2027-01-02",
   "market_data_date": "2026-12-31",
   "market_state": "non_trading",

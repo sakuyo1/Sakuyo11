@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02 18:43",
+  "generated_at": "2027-01-02 22:26",
   "status": {
     "schema_version": 1,
-    "checked_at": "2027-01-02 18:43",
-    "slot": "midday",
-    "slot_label": "午间脉搏",
+    "checked_at": "2027-01-02 22:26",
+    "slot": "close",
+    "slot_label": "收盘快照",
     "target_date": "2027-01-02",
     "market_data_date": "2026-12-31",
     "market_state": "non_trading",
@@ -15,7 +15,7 @@
   },
   "global": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 18:43",
+    "generated_at": "2027-01-02 22:26",
     "markets": [
       {
         "code": "SPX",
@@ -195,7 +195,7 @@
   },
   "analysis": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 18:43",
+    "generated_at": "2027-01-02 22:26",
     "score": 20,
     "stance": "谨慎偏多",
     "color": "#e05a47",
@@ -283,6 +283,12 @@
         "source": "Moomoo",
         "published": "Fri, 01 Jan 2027 19:38:14 GMT",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xelMxSHVOSk1wa3Zac1M3UkRhdXp4eWRRTVJhYktEZnRWUVEyUVNHVzV1QUhZdHltX3Z2cmFmcXBCb09MaTdPWHBZc3FfOWwwNUgzcmhuX19MVVIt?oc=5"
+      },
+      {
+        "title": "一周展望：美以突袭伊朗将引爆市场连锁反应，特朗普在华盛顿也有一场硬仗",
+        "source": "富途牛牛",
+        "published": "Sat, 02 Jan 2027 12:05:12 GMT",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSWd4S3NucU9JbzRIUnFNc0dCb3BVOTB5TUx1X0E0bHk2ZUhJREdLcXUxczYwQVQwOVdEMnM3TmdjQlZtNmlNTHFFZXZfekJXRDhad1E2VXF6LXJCMmFYb19aUy1DMDREQVlhblVUSUQ0R3c5eVd6ZWhZZXFLd3FlT1kxMnJHTjhMWldsaEJyRUdaTjM2NjQ2V0xvUS1uemM?oc=5"
       },
       {
         "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
@@ -413,11 +419,11 @@
   },
   "scorecard": {
     "schema_version": 1,
-    "generated_at": "2027-01-02 18:43",
+    "generated_at": "2027-01-02 22:26",
     "method": "真实运行信号的前向检验；不使用回填的全球与新闻数据伪造历史成绩。",
     "status": "ready",
     "minimum_samples": 20,
-    "signal_count": 519,
+    "signal_count": 520,
     "matured_1d": 508,
     "directional_1d": 440,
     "hit_rate_1d": 57.7,
@@ -454,14 +460,39 @@
       }
     ],
     "current": {
-      "captured_at": "2027-01-02 18:43",
-      "slot": "midday",
+      "captured_at": "2027-01-02 22:26",
+      "slot": "close",
       "score": "20",
       "stance": "谨慎偏多",
       "confidence": "中",
       "health": "markets,us10y,vix"
     },
     "recent": [
+      {
+        "captured_at": "2027-01-02 22:26",
+        "slot": "close",
+        "signal_date": "2027-01-02",
+        "market_asof_date": "2026-12-31",
+        "score": "20",
+        "stance": "谨慎偏多",
+        "confidence": "中",
+        "sh_close": "3610.97",
+        "sh_pct": "0.76",
+        "global_avg": "-0.2773",
+        "a50_pct": "-0.3945631067961086",
+        "usdcnh": "6.6681",
+        "usdcnh_pct": "-0.014994526997647029",
+        "dxy": "107.4388",
+        "dxy_pct": "-0.03219401265801558",
+        "vix": "15.44",
+        "us10y": "4.94",
+        "health": "markets,us10y,vix",
+        "return_1d": null,
+        "return_3d": null,
+        "return_5d": null,
+        "direction": 1,
+        "hit_1d": null
+      },
       {
         "captured_at": "2027-01-02 18:43",
         "slot": "midday",
@@ -932,31 +963,6 @@
         "us10y": "4.94",
         "health": "markets,us10y,vix",
         "return_1d": 0.76,
-        "return_3d": null,
-        "return_5d": null,
-        "direction": 1,
-        "hit_1d": true
-      },
-      {
-        "captured_at": "2026-12-29 23:45",
-        "slot": "close",
-        "signal_date": "2026-12-29",
-        "market_asof_date": "2026-12-29",
-        "score": "11",
-        "stance": "谨慎偏多",
-        "confidence": "中",
-        "sh_close": "3562.50",
-        "sh_pct": "0.25",
-        "global_avg": "0.2027",
-        "a50_pct": "-0.00713153724246629",
-        "usdcnh": "6.6728",
-        "usdcnh_pct": "-0.14216661927779484",
-        "dxy": "106.4214",
-        "dxy_pct": "-0.009395723442506831",
-        "vix": "15.44",
-        "us10y": "4.94",
-        "health": "markets,us10y,vix",
-        "return_1d": 0.59,
         "return_3d": null,
         "return_5d": null,
         "direction": 1,
